@@ -94,8 +94,14 @@ esto es un check update, se encarga de buscar las ultimas actualizaciones de las
 cd C:\ruta donde instalaste el bot\Elmobot
 npm install -g npm-check-updates
 
-una vez instalado solo pone esto cuando quieras actualizar las librerias:
+una vez instalado solo pone esto cuando quieras ver si las librerias tienen actualizacion:
+cd C:\ruta donde instalaste el bot\Elmobot
+npm-check-updates  (ahi vas viendo que actualizar o no, por que hay actualizaciones no compatibles que pueden romper todo )
 
+para actualizar de a una libreria a la vez:
+npm install libreria@latest  (donde dice libreria es donde va el nombre que te dio el check update)
+
+y si queres actualizar todo de una (NO RECOMENDABLE) pones:
 cd C:\ruta donde instalaste el bot\Elmobot
 npx npm-check-updates -u
 npm install

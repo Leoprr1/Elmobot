@@ -33993,7 +33993,8 @@
       "Señor sexo va a impedir esto",
       "Y si q t va a importar",
       "Buee",
-      "holi"
+      "holi",
+      ".ban"
     ]
   },
   {
@@ -138496,7 +138497,8 @@
   {
     "match": "No me invitaban",
     "answers": [
-      "entra"
+      "entra",
+      "No"
     ]
   },
   {
@@ -279758,7 +279760,8 @@
   {
     "match": "voka",
     "answers": [
-      "JAJAJ"
+      "JAJAJ",
+      "Soy de Vélez"
     ]
   },
   {
@@ -415371,6 +415374,12 @@
     "answers": [
       "hoy no puedo chaval",
       "yo no poder"
+    ]
+  },
+  {
+    "match": "Ribernabeu bosterito dolido",
+    "answers": [
+      "Jejejejej te salió mal"
     ]
   }
 ]
