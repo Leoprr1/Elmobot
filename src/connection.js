@@ -1,6 +1,6 @@
 /**
- * Inicialización del bot con QR
- * Conexión estable usando Baileys con Watchdog y Reconexión Controlada
+- Inicialización del bot con QR
+- Conexión estable usando Baileys con Watchdog y Reconexión Controlada
  */
 const path = require("node:path");
 const fs = require("node:fs");
@@ -176,31 +176,61 @@ async function handleReconnect(reason) {
   }
 }
 
+async function resolveWaVersion(baileysModule) {
+  const { fetchLatestBaileysVersion, fetchLatestWaWebVersion } = baileysModule;
+
+  if (typeof fetchLatestWaWebVersion === "function") {
+    try {
+      const webResult = await fetchLatestWaWebVersion();
+      if (Array.isArray(webResult?.version) && webResult.version.length === 3) {
+        return {
+          version: webResult.version,
+          isLatest: webResult.isLatest ?? true,
+        };
+      }
+    } catch {}
+  }
+
+  return fetchLatestBaileysVersion();
+}
+
 async function connect() {
   if (isShuttingDown) return null;
 
+  const baileysModule = await import("@whiskeysockets/baileys");
   const {
     default: makeWASocket,
     DisconnectReason,
     useMultiFileAuthState,
-    fetchLatestBaileysVersion,
+    Browsers,
     isJidBroadcast,
     isJidStatusBroadcast,
     isJidNewsletter,
-  } = await import("@whiskeysockets/baileys");
+  } = baileysModule;
 
   const authPath = path.resolve(__dirname, "..", "assets", "auth", "baileys");
+  if (!fs.existsSync(authPath)) {
+    fs.mkdirSync(authPath, { recursive: true });
+  }
 
   const { state, saveCreds } = await useMultiFileAuthState(authPath);
-  const { version, isLatest } = await fetchLatestBaileysVersion();
+  const { version, isLatest } = await resolveWaVersion(baileysModule);
 
   destroyActiveSocket();
 
+  const browserConfig = Browsers?.macOS
+    ? Browsers.macOS("Desktop")
+    : Browsers?.ubuntu
+      ? Browsers.ubuntu("Desktop")
+      : ["Desktop", "Chrome", "124.0.0.0"];
+
   const socket = makeWASocket({
     version,
+    browser: browserConfig,
     logger,
     auth: state,
     printQRInTerminal: false,
+    syncFullHistory: false,
     msgRetryCounterCache,
     keepAliveIntervalMs: 20000,
     connectTimeoutMs: 20000,
@@ -274,7 +304,9 @@ async function connect() {
       // Si el apagado fue iniciado voluntariamente por PM2 / sistema, ignorar eventos de reconexión
       if (isShuttingDown) return;
 
-      const reason = lastDisconnect?.error?.output?.statusCode;
+      const reason =
+        lastDisconnect?.error?.output?.statusCode ??
+        lastDisconnect?.error?.code;
       warningLog("Conexión cerrada. Motivo: " + reason);
 
       if (reason === DisconnectReason.loggedOut) {
@@ -308,7 +340,6 @@ process.on("uncaughtException", (err) => {
 });
 
 exports.connect = connect;
-
 
 
 
