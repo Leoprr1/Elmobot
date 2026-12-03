@@ -1,5 +1,7 @@
 const groupStats = require("../../database/groupStats");
 
+const THREE_DAYS_MS = 3 * 24 * 60 * 60 * 1000; // 3 días
+
 function formatTime(ms) {
   let seconds = Math.floor(ms / 1000);
 
@@ -74,18 +76,19 @@ module.exports = {
     const users = Object.entries(stats);
     users.sort((a, b) => (now - b[1].lastMessage) - (now - a[1].lastMessage));
 
-    let text = "💤 *AFK DEL GRUPO*\n\n";
+    let text = "💤 *AFK DEL GRUPO*\n";
+    text += "⚠️ _Los que tengan 7 días o más de AFK serán eliminados._\n\n";
     const mentions = [];
 
     for (const [jid, data] of users) {
       const number = jid.split("@")[0];
       mentions.push(jid);
 
-      const totalAfkFormatted = formatTime(data.totalAfk);
-      const currentAfkFormatted = formatTime(now - data.lastMessage);
+      const currentAfkMs = now - data.lastMessage;
+      const currentAfkFormatted = formatTime(currentAfkMs);
+      const warningText = currentAfkMs >= THREE_DAYS_MS ? " ⚠️ activate o serás eliminado" : "";
 
-      text += `👤 @${number}\n`;
-      text += ` 💤 AFK acumulado: ${totalAfkFormatted}\n`;
+      text += `👤 @${number}${warningText}\n`;
       text += ` ⏳ AFK actual: ${currentAfkFormatted}\n`;
       text += ` 📩 Mensajes: ${data.messages}\n\n`;
     }
@@ -93,6 +96,5 @@ module.exports = {
     await socket.sendMessage(remoteJid, { text, mentions });
   },
 };
-
 
 

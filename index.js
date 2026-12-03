@@ -114,9 +114,9 @@ async function startBot() {
         // Llama a connect() y deja que connection.js tome el control de las reconexiones
         socketGlobal = await connect();
 
-        setTimeout(() => startTyCSystem(socketGlobal), 10000);
-        setTimeout(() => require("./src/commands/member/rpg.js"), 10000);
-        setTimeout(() => { require("./yt-dlp-update")(); }, 10000);
+        setTimeout(() => startTyCSystem(socketGlobal), 20000);
+        setTimeout(() => require("./src/commands/member/rpg.js"), 20000);
+        setTimeout(() => { require("./yt-dlp-update")(); }, 20000);
 
         successLog("✅ Bot iniciado y listo.");
       } catch (err) {
