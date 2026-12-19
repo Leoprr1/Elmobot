@@ -217,19 +217,19 @@
   },
   "120363170281901951@g.us": {
     "171605586141203@lid": {
-      "messages": 101,
-      "lastMessage": 1796259796691,
-      "totalAfk": 24139787959
+      "messages": 106,
+      "lastMessage": 1797608444090,
+      "totalAfk": 25488435358
     },
     "223256997032099@lid": {
-      "messages": 2220,
-      "lastMessage": 1796262828147,
-      "totalAfk": 24120094394
+      "messages": 2268,
+      "lastMessage": 1797664817101,
+      "totalAfk": 25522083348
     },
     "65489778770156@lid": {
-      "messages": 1790,
-      "lastMessage": 1796260033975,
-      "totalAfk": 23530467793
+      "messages": 1847,
+      "lastMessage": 1797664561158,
+      "totalAfk": 24934994976
     },
     "49705807536244@lid": {
       "lastMessage": 1796083641100,
@@ -237,9 +237,9 @@
       "messages": 78
     },
     "15492618166445@lid": {
-      "lastMessage": 1796253225140,
-      "totalAfk": 23442182454,
-      "messages": 26
+      "lastMessage": 1796984073439,
+      "totalAfk": 24173030753,
+      "messages": 30
     },
     "110986719670373@lid": {
       "lastMessage": 1772811042686,
@@ -252,14 +252,14 @@
       "totalAfk": 498465413
     },
     "78718647164973@lid": {
-      "messages": 102,
-      "lastMessage": 1796260010985,
-      "totalAfk": 22901029625
+      "messages": 126,
+      "lastMessage": 1797665417168,
+      "totalAfk": 24306435808
     },
     "49869033083013@lid": {
-      "messages": 80,
-      "lastMessage": 1796159775199,
-      "totalAfk": 22797530508
+      "messages": 84,
+      "lastMessage": 1797524836409,
+      "totalAfk": 24162591718
     },
     "241502252982276@lid": {
       "lastMessage": 1773623401355,
@@ -267,29 +267,29 @@
       "messages": 2
     },
     "122604958572601@lid": {
-      "messages": 819,
-      "lastMessage": 1796245666168,
-      "totalAfk": 20978520752
+      "messages": 864,
+      "lastMessage": 1797664561161,
+      "totalAfk": 22397415745
     },
     "65919745306692@lid": {
-      "messages": 6538,
-      "lastMessage": 1796262862966,
-      "totalAfk": 19489954720
+      "messages": 6770,
+      "lastMessage": 1797664561343,
+      "totalAfk": 20891653097
     },
     "231108700590308@lid": {
-      "messages": 4273,
-      "lastMessage": 1796083650295,
-      "totalAfk": 9524158641
+      "messages": 4325,
+      "lastMessage": 1797282346348,
+      "totalAfk": 10722854694
     },
     "276841428475972@lid": {
-      "messages": 3068,
-      "lastMessage": 1796083646235,
-      "totalAfk": 8740191207
+      "messages": 3086,
+      "lastMessage": 1797478687523,
+      "totalAfk": 10135232495
     },
     "166357790404640@lid": {
-      "messages": 391,
-      "lastMessage": 1796253393505,
-      "totalAfk": 6926241693
+      "messages": 435,
+      "lastMessage": 1797292276982,
+      "totalAfk": 7965125170
     },
     "239904743239768@lid": {
       "messages": 20,
@@ -297,9 +297,9 @@
       "totalAfk": 3632635710
     },
     "117639842140266@lid": {
-      "messages": 93,
-      "lastMessage": 1796260550702,
-      "totalAfk": 176922964
+      "messages": 144,
+      "lastMessage": 1797644941195,
+      "totalAfk": 1561313457
     },
     "242206191419625@lid": {
       "lastMessage": 1796253831215,
@@ -325,38 +325,53 @@
       "messages": 10,
       "lastMessage": 1796255987809,
       "totalAfk": 139622
+    },
+    "122965484159104@lid": {
+      "messages": 12,
+      "lastMessage": 1796965390483,
+      "totalAfk": 88192610
+    },
+    "119263473987585@lid": {
+      "messages": 6,
+      "lastMessage": 1797246012382,
+      "totalAfk": 1824610
+    },
+    "132551381356645@lid": {
+      "messages": 21,
+      "lastMessage": 1797606711934,
+      "totalAfk": 92393741
     }
   },
   "120363040842040932@g.us": {
     "207077754544168@lid": {
-      "messages": 27,
-      "lastMessage": 1796174751597,
-      "totalAfk": 23984057290
+      "messages": 34,
+      "lastMessage": 1797470388843,
+      "totalAfk": 25279694536
     },
     "272429909803118@lid": {
-      "messages": 19,
-      "lastMessage": 1796083647307,
-      "totalAfk": 23878724262
+      "messages": 22,
+      "lastMessage": 1797609514851,
+      "totalAfk": 25404591806
     },
     "185847613800655@lid": {
-      "messages": 3,
-      "lastMessage": 1793382977403,
-      "totalAfk": 21178029668
+      "messages": 5,
+      "lastMessage": 1797470945837,
+      "totalAfk": 25265998102
     },
     "61405147480180@lid": {
-      "messages": 13,
-      "lastMessage": 1796083647908,
-      "totalAfk": 23878689420
+      "messages": 21,
+      "lastMessage": 1797596517206,
+      "totalAfk": 25391558718
     },
     "136172055584838@lid": {
-      "messages": 27,
-      "lastMessage": 1796083647309,
-      "totalAfk": 23878528427
+      "messages": 32,
+      "lastMessage": 1797613134994,
+      "totalAfk": 25408016112
     },
     "233311465173046@lid": {
-      "messages": 38,
-      "lastMessage": 1796083647025,
-      "totalAfk": 23877877775
+      "messages": 45,
+      "lastMessage": 1797594945814,
+      "totalAfk": 25389176564
     },
     "233706501451969@lid": {
       "messages": 12,
@@ -364,14 +379,14 @@
       "totalAfk": 23875168299
     },
     "48992809439426@lid": {
-      "messages": 168,
-      "lastMessage": 1796259864951,
-      "totalAfk": 24049927291
+      "messages": 208,
+      "lastMessage": 1797613742582,
+      "totalAfk": 25403804922
     },
     "84787167510697@lid": {
-      "messages": 12,
-      "lastMessage": 1796083647604,
-      "totalAfk": 23873261605
+      "messages": 15,
+      "lastMessage": 1797608267349,
+      "totalAfk": 25397881350
     },
     "202911451742320@lid": {
       "messages": 3,
@@ -379,9 +394,9 @@
       "totalAfk": 18773354645
     },
     "153373315743771@lid": {
-      "messages": 1,
-      "lastMessage": 1772220824429,
-      "totalAfk": 0
+      "messages": 2,
+      "lastMessage": 1797475808033,
+      "totalAfk": 25254983604
     },
     "210066900803809@lid": {
       "messages": 5,
@@ -394,19 +409,19 @@
       "totalAfk": 609264388
     },
     "65214917640413@lid": {
-      "messages": 22,
-      "lastMessage": 1796083647029,
-      "totalAfk": 23859174234
+      "messages": 29,
+      "lastMessage": 1797607967102,
+      "totalAfk": 25383494307
     },
     "259596497228014@lid": {
-      "messages": 18,
-      "lastMessage": 1796083623998,
-      "totalAfk": 23853091313
+      "messages": 21,
+      "lastMessage": 1797610567373,
+      "totalAfk": 25380034688
     },
     "223256997032099@lid": {
-      "messages": 134,
-      "lastMessage": 1796259875000,
-      "totalAfk": 23703485838
+      "messages": 151,
+      "lastMessage": 1797476700127,
+      "totalAfk": 24920310965
     },
     "68706726113440@lid": {
       "messages": 5,
@@ -419,9 +434,9 @@
       "totalAfk": 16970569787
     },
     "110526772318309@lid": {
-      "messages": 116,
-      "lastMessage": 1796259856425,
-      "totalAfk": 23444188702
+      "messages": 126,
+      "lastMessage": 1797477047763,
+      "totalAfk": 24661380040
     },
     "18494213095617@lid": {
       "messages": 2,
@@ -429,24 +444,24 @@
       "totalAfk": 5399
     },
     "169359905448030@lid": {
-      "messages": 4,
-      "lastMessage": 1787799852196,
-      "totalAfk": 459157788
+      "messages": 6,
+      "lastMessage": 1797472040930,
+      "totalAfk": 10131346522
     },
     "138246491267254@lid": {
-      "messages": 21,
-      "lastMessage": 1796083646573,
-      "totalAfk": 8742057794
+      "messages": 30,
+      "lastMessage": 1797594879152,
+      "totalAfk": 10253290373
     },
     "250658720579762@lid": {
-      "messages": 8,
-      "lastMessage": 1796083624279,
-      "totalAfk": 8135688791
+      "messages": 10,
+      "lastMessage": 1797015294888,
+      "totalAfk": 9067359400
     },
     "199806173577426@lid": {
-      "messages": 22,
-      "lastMessage": 1796083623386,
-      "totalAfk": 7551415578
+      "messages": 25,
+      "lastMessage": 1797525198462,
+      "totalAfk": 8992990654
     },
     "90052730347710@lid": {
       "messages": 2,
@@ -459,9 +474,9 @@
       "totalAfk": 1798262889
     },
     "151337568329928@lid": {
-      "messages": 3,
-      "lastMessage": 1796083624826,
-      "totalAfk": 5124571687
+      "messages": 5,
+      "lastMessage": 1797613019091,
+      "totalAfk": 6653965952
     }
   },
   "120363405690131534@g.us": {
@@ -6680,9 +6695,9 @@
       "totalAfk": 0
     },
     "212571588174004@lid": {
-      "messages": 12,
-      "lastMessage": 1796083621713,
-      "totalAfk": 3917581000
+      "messages": 13,
+      "lastMessage": 1796790317192,
+      "totalAfk": 4624276479
     },
     "51531571265755@lid": {
       "messages": 1,

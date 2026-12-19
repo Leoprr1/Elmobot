@@ -4,7 +4,7 @@
     "age": 23,
     "profilePic": "https://pps.whatsapp.net/v/t61.24694-24/629820609_2458296547989441_5873245192476862078_n.jpg?stp=dst-jpg_s96x96_tt6&ccb=11-4&oh=01_Q5Aa5gHOPj8gPoZRu6zK6PDimHY9RLyPxr4HVZuZSxewvOGmrw&oe=6AB09198&_nc_sid=5e03e0&_nc_cat=107",
     "registeredAt": 1772594534960,
-    "commandsUsed": 17892,
+    "commandsUsed": 17928,
     "gender": "Hombre 👨"
   },
   "148137834471521@lid": {
@@ -306,21 +306,21 @@
     "age": 67,
     "profilePic": "https://pps.whatsapp.net/v/t61.24694-24/678335770_1098620935826981_2617454671105752854_n.jpg?stp=dst-jpg_s96x96_tt6&ccb=11-4&oh=01_Q5Aa5QGsxY6RpirUKwf41BXJQUDQb6HWArKlygynKjMhWlCg1Q&oe=6A89F077&_nc_sid=5e03e0&_nc_cat=108",
     "registeredAt": 1786525331809,
-    "commandsUsed": 74
+    "commandsUsed": 78
   },
   "122604958572601@lid": {
     "name": "martin",
     "age": 18,
     "profilePic": "https://pps.whatsapp.net/v/t61.24694-24/676993649_1366523218207048_8856964853119575509_n.jpg?stp=dst-jpg_s96x96_tt6&ccb=11-4&oh=01_Q5Aa5QG2jJLHZRoQ6G5tJ65juk4r5YHw1rkPxRlZ_SMkj5W0pw&oe=6A896E70&_nc_sid=5e03e0&_nc_cat=107",
     "registeredAt": 1786532548185,
-    "commandsUsed": 104
+    "commandsUsed": 106
   },
   "231108700590308@lid": {
     "name": "candeperdido",
     "age": 20,
     "profilePic": "https://pps.whatsapp.net/v/t61.24694-24/679356979_1354072720147342_4551973371344186433_n.jpg?stp=dst-jpg_s96x96_tt6&ccb=11-4&oh=01_Q5Aa5QEEBtxdKV6VwCXXKHg13YpQ-GspkXVXxj-Sjhe4JVD09A&oe=6A89D031&_nc_sid=5e03e0&_nc_cat=110",
     "registeredAt": 1786559548788,
-    "commandsUsed": 2301
+    "commandsUsed": 2306
   },
   "234003441414306@lid": {
     "name": "tobias",
@@ -362,7 +362,7 @@
     "age": 1,
     "profilePic": null,
     "registeredAt": 1786575707704,
-    "commandsUsed": 5289
+    "commandsUsed": 5470
   },
   "56114485940456@lid": {
     "name": "Ian",
@@ -1048,7 +1048,7 @@
     "age": 22,
     "profilePic": "https://pps.whatsapp.net/v/t61.24694-24/814380121_3290829394458280_2859574600220962916_n.jpg?stp=dst-jpg_s96x96_tt6&ccb=11-4&oh=01_Q5Aa5gFHu6_1z-ZIcFgD_zKYTm4cUolVw60jb_jfZbWym8FKWg&oe=6AC80097&_nc_sid=5e03e0&_nc_cat=107",
     "registeredAt": 1787421149464,
-    "commandsUsed": 2947,
+    "commandsUsed": 2950,
     "gender": "Mujer 👩"
   },
   "33299200221204@lid": {
@@ -1508,7 +1508,7 @@
     "gender": "Hombre 👨",
     "profilePic": "https://pps.whatsapp.net/v/t61.24694-24/688057052_2461654117677883_5629840537041155650_n.jpg?stp=dst-jpg_s96x96_tt6&ccb=11-4&oh=01_Q5Aa5gGf_A35T-mAfiM0MlCrwxdUAdJqJpHDjssZs5ido6rUIg&oe=6AB4D723&_nc_sid=5e03e0&_nc_cat=110",
     "registeredAt": 1789384520601,
-    "commandsUsed": 279
+    "commandsUsed": 317
   },
   "76429580595313@lid": {
     "name": "mateo,",
@@ -1556,7 +1556,7 @@
     "gender": "Hombre 👨",
     "profilePic": null,
     "registeredAt": 1790084302502,
-    "commandsUsed": 38
+    "commandsUsed": 39
   },
   "79285750603905@lid": {
     "name": "Alexis",
@@ -1565,5 +1565,13 @@
     "profilePic": "https://pps.whatsapp.net/v/t61.24694-24/819956773_1657851196048221_8254441608264814072_n.jpg?stp=dst-jpg_s96x96_tt6&ccb=11-4&oh=01_Q5Aa5gE0MRzpsqeopOEMVzG-rGNJD8RuXMsHNbKGzQJwDdmwCQ&oe=6AC43E0E&_nc_sid=5e03e0&_nc_cat=100",
     "registeredAt": 1790386772383,
     "commandsUsed": 6
+  },
+  "119263473987585@lid": {
+    "name": "clara",
+    "age": 17,
+    "gender": "Mujer 👩",
+    "profilePic": "https://pps.whatsapp.net/v/t61.24694-24/822899965_2045486536143396_7715773189756062738_n.jpg?stp=dst-jpg_s96x96_tt6&ccb=11-4&oh=01_Q5Aa6QH6g0poUSNHw3C9hZqfL_1ZhLczgZVr3ZXU-jvT4hIpxg&oe=6B2CE7B6&_nc_sid=5e03e0&_nc_cat=108",
+    "registeredAt": 1797244212717,
+    "commandsUsed": 2
   }
 }

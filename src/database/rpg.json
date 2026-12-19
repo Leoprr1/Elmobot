@@ -551,7 +551,7 @@
     ],
     "profecion": null,
     "lid": "65489778770156@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "homeChest": [
       {
         "tipo": "mascota",
@@ -789,7 +789,7 @@
   },
   "117639842140266@lid": {
     "nivel": 509,
-    "xp": 22703,
+    "xp": 23003,
     "hp": 13595,
     "hpMax": 10200,
     "mana": 7170,
@@ -1178,7 +1178,7 @@
     ],
     "profecion": null,
     "lid": "117639842140266@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "homeChest": [],
     "hasHouse": true,
     "enCasa": true,
@@ -1186,7 +1186,7 @@
       "nivel": 406,
       "atk": 8150,
       "hp": 40700,
-      "lastKO": 1786904265427
+      "lastKO": 1797449300339
     },
     "misionesCooldown": {
       "ruinas": 1758993472502,
@@ -1201,7 +1201,7 @@
     },
     "manaMax": 5170,
     "inmunidadKO": true,
-    "inmunidadKOStart": 1786904283644,
+    "inmunidadKOStart": 1797449321667,
     "lastManaRegen": 0,
     "mascotas": [],
     "academia": {
@@ -1278,7 +1278,7 @@
     "hpMax": 63080,
     "mana": 36510,
     "manamax": 32610,
-    "monedas": 922016020681705000,
+    "monedas": 922018020676582900,
     "arma": {
       "code": "X05",
       "nombre": "🕳️⚔️ Espada del Fin de los Tiempos ⏳💀",
@@ -2990,7 +2990,7 @@
     ],
     "profecion": null,
     "lid": "223256997032099@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "homeChest": [
       {
         "uid": "mfciizw2gv1whm",
@@ -3321,13 +3321,13 @@
     }
   },
   "65919745306692@lid": {
-    "nivel": 2297,
-    "xp": 152324,
-    "hp": 49565,
-    "hpMax": 46010,
-    "mana": 25310,
-    "manamax": 23060,
-    "monedas": 122902075436771,
+    "nivel": 2348,
+    "xp": 123360,
+    "hp": 101170,
+    "hpMax": 47030,
+    "mana": 25820,
+    "manamax": 23570,
+    "monedas": 122902669448192,
     "arma": {
       "code": "X01",
       "nombre": "🌌⚔️ Espada del Juicio Primordial 👑💀",
@@ -3342,459 +3342,13 @@
       "precio": 100000000,
       "uid": "mt5s4rd4103"
     },
-    "inventario": [
-      {
-        "code": "F10",
-        "nombre": "⚡ Manto del Señor de las Tormentas 🌪️🌩️",
-        "defensa": 1500,
-        "precio": 500000,
-        "uid": "mueimywl95"
-      },
-      {
-        "code": "F01",
-        "nombre": "⚔️ Espada del Alba Eterna 🌅✨",
-        "dano": 1500,
-        "precio": 500000,
-        "uid": "muend35q163"
-      },
-      {
-        "code": "H08",
-        "nombre": "❄️ Placas de Agujero Negro 👑🧊",
-        "defensa": 2000,
-        "precio": 1000000,
-        "uid": "muengb8h453"
-      },
-      {
-        "code": "L05",
-        "nombre": "Ballesta Legendaria",
-        "dano": 820,
-        "precio": 100000,
-        "uid": "muen8psc969"
-      },
-      {
-        "code": "P6",
-        "nombre": "Poción de Vida (600)",
-        "tipo": "pocion",
-        "curacion": 600,
-        "precio": 6000,
-        "uid": "muenh96u502"
-      },
-      {
-        "code": "L20",
-        "nombre": "Armadura Celestial",
-        "defensa": 500,
-        "precio": 100000,
-        "uid": "muenb112263"
-      },
-      {
-        "code": "H07",
-        "nombre": "🔥 Coraza de Fragmento Solar 🕊️♨️",
-        "defensa": 2000,
-        "precio": 1000000,
-        "uid": "muenep9255"
-      },
-      {
-        "code": "H06",
-        "nombre": "🛡️ Armadura del Infinito 🌌✨",
-        "defensa": 2000,
-        "precio": 1000000,
-        "uid": "muhuhi4k738"
-      },
-      {
-        "code": "F07",
-        "nombre": "🔥 Coraza del Fénix Renacido 🕊️♨️",
-        "defensa": 1500,
-        "precio": 500000,
-        "uid": "muendd3o890"
-      },
-      {
-        "code": "L02",
-        "nombre": "Hacha del Apocalipsis",
-        "dano": 850,
-        "precio": 100000,
-        "uid": "muhubmvr664"
-      },
-      {
-        "code": "F05",
-        "nombre": "🌑 Mandoble del Eclipse Oscuro 🌙⚔️",
-        "dano": 1500,
-        "precio": 500000,
-        "uid": "muenamwk339"
-      },
-      {
-        "code": "F05",
-        "nombre": "🌑 Mandoble del Eclipse Oscuro 🌙⚔️",
-        "dano": 1500,
-        "precio": 500000,
-        "uid": "muenamwk339"
-      },
-      {
-        "code": "F04",
-        "nombre": "🌪️ Arco de las Tormentas Eternas ⚡🏹",
-        "dano": 1500,
-        "precio": 500000,
-        "uid": "muhuess4512"
-      },
-      {
-        "code": "X08",
-        "nombre": "❄️🌑 Placas del Coloso del Abismo 🧊👑",
-        "defensa": 10000,
-        "precio": 100000000,
-        "uid": "mulxdwhm392"
-      },
-      {
-        "code": "F09",
-        "nombre": "🌑 Armadura del Eclipse Abismal 🌙⚔️",
-        "defensa": 1500,
-        "precio": 500000,
-        "uid": "muend35q860"
-      },
-      {
-        "code": "H01",
-        "nombre": "⚔️ Espada del Infinito 🌌💀",
-        "dano": 2000,
-        "precio": 1000000,
-        "uid": "muen8psc852"
-      },
-      {
-        "code": "L20",
-        "nombre": "Armadura Celestial",
-        "defensa": 500,
-        "precio": 100000,
-        "uid": "muenb112263"
-      },
-      {
-        "code": "H09",
-        "nombre": "🌑 Armadura Absorvedora de Materia 🌙⚔️",
-        "defensa": 2000,
-        "precio": 1000000,
-        "uid": "muenba1p649"
-      },
-      {
-        "code": "Z18",
-        "nombre": "Escudo Grande de Hierro",
-        "defensa": 28,
-        "precio": 4800,
-        "uid": "muendd3o187"
-      },
-      {
-        "code": "F06",
-        "nombre": "🛡️ Armadura del Guardián Celestial 🌌✨",
-        "defensa": 1500,
-        "precio": 500000,
-        "uid": "muencu0j410"
-      },
-      {
-        "code": "L03",
-        "nombre": "Lanza Celestial",
-        "dano": 870,
-        "precio": 100000,
-        "uid": "muidey45297"
-      },
-      {
-        "code": "F03",
-        "nombre": "🐉 Lanza del Dragón Carmesí 🔥🔥",
-        "dano": 1500,
-        "precio": 500000,
-        "uid": "muenbpp5224"
-      },
-      {
-        "code": "F08",
-        "nombre": "❄️ Placas del Trono Gélido 👑🧊",
-        "defensa": 1500,
-        "precio": 500000,
-        "uid": "muen8psc495"
-      },
-      {
-        "code": "Z12",
-        "nombre": "Casco de Acero",
-        "defensa": 20,
-        "precio": 4000,
-        "uid": "muhvit0r938"
-      },
-      {
-        "code": "MP6",
-        "nombre": "Poción de Mana (600)",
-        "tipo": "mana",
-        "mana": 600,
-        "precio": 6500,
-        "uid": "mugabwm9952"
-      },
-      {
-        "code": "F01",
-        "nombre": "⚔️ Espada del Alba Eterna 🌅✨",
-        "dano": 1500,
-        "precio": 500000,
-        "uid": "muend35q163"
-      },
-      {
-        "code": "F09",
-        "nombre": "🌑 Armadura del Eclipse Abismal 🌙⚔️",
-        "defensa": 1500,
-        "precio": 500000,
-        "uid": "muend35q860"
-      },
-      {
-        "code": "L11",
-        "nombre": "Escudo de los Dioses",
-        "defensa": 500,
-        "precio": 100000,
-        "uid": "muhuixlm246"
-      },
-      {
-        "code": "F01",
-        "nombre": "⚔️ Espada del Alba Eterna 🌅✨",
-        "dano": 1500,
-        "precio": 500000,
-        "uid": "muend35q163"
-      },
-      {
-        "code": "L20",
-        "nombre": "Armadura Celestial",
-        "defensa": 500,
-        "precio": 100000,
-        "uid": "muenb112263"
-      },
-      {
-        "code": "L06",
-        "nombre": "Espada Corta de los Dioses",
-        "dano": 830,
-        "precio": 100000,
-        "uid": "muenamwk849"
-      },
-      {
-        "code": "H08",
-        "nombre": "❄️ Placas de Agujero Negro 👑🧊",
-        "defensa": 2000,
-        "precio": 1000000,
-        "uid": "muengb8h453"
-      },
-      {
-        "code": "L02",
-        "nombre": "Hacha del Apocalipsis",
-        "dano": 850,
-        "precio": 100000,
-        "uid": "muhubmvr664"
-      },
-      {
-        "code": "L03",
-        "nombre": "Lanza Celestial",
-        "dano": 870,
-        "precio": 100000,
-        "uid": "muidey45297"
-      },
-      {
-        "code": "L16",
-        "nombre": "Hombreras Legendarias",
-        "defensa": 490,
-        "precio": 100000,
-        "uid": "muenfkq0309"
-      },
-      {
-        "code": "MP1",
-        "nombre": "Poción de Mana (100)",
-        "tipo": "mana",
-        "mana": 100,
-        "precio": 1500,
-        "uid": "muhvjmra22"
-      },
-      {
-        "code": "L04",
-        "nombre": "Arco del Fénix",
-        "dano": 800,
-        "precio": 100000,
-        "uid": "mudd6dup606"
-      },
-      {
-        "code": "L19",
-        "nombre": "Casco del Olimpo",
-        "defensa": 495,
-        "precio": 100000,
-        "uid": "murth3bm437"
-      },
-      {
-        "code": "L08",
-        "nombre": "Maza de los Titanes",
-        "dano": 900,
-        "precio": 100000,
-        "uid": "murth3bm710"
-      },
-      {
-        "code": "L12",
-        "nombre": "Casco de los Titanes",
-        "defensa": 480,
-        "precio": 100000,
-        "uid": "mut08y6f756"
-      },
-      {
-        "code": "L09",
-        "nombre": "Espadón del Olimpo",
-        "dano": 950,
-        "precio": 100000,
-        "uid": "mut08y6f915"
-      },
-      {
-        "code": "L09",
-        "nombre": "Espadón del Olimpo",
-        "dano": 950,
-        "precio": 100000,
-        "uid": "mut08y6f915"
-      },
-      {
-        "code": "H10",
-        "nombre": "⚡ Manto de Zeno Sama 🌪️🌩️",
-        "defensa": 2000,
-        "precio": 1000000,
-        "uid": "murg6qje946"
-      },
-      {
-        "code": "P4",
-        "nombre": "Poción de Vida (400)",
-        "tipo": "pocion",
-        "curacion": 400,
-        "precio": 4000,
-        "uid": "muuuuo9p617"
-      },
-      {
-        "code": "L11",
-        "nombre": "Escudo de los Dioses",
-        "defensa": 500,
-        "precio": 100000,
-        "uid": "mvb0jrr2870"
-      },
-      {
-        "code": "L15",
-        "nombre": "Botas del Olimpo",
-        "defensa": 470,
-        "precio": 100000,
-        "uid": "mvb0jrr2205"
-      },
-      {
-        "code": "L16",
-        "nombre": "Hombreras Legendarias",
-        "defensa": 490,
-        "precio": 100000,
-        "uid": "mvb0jrr2845"
-      },
-      {
-        "code": "L11",
-        "nombre": "Escudo de los Dioses",
-        "defensa": 500,
-        "precio": 100000,
-        "uid": "mvb0jrr2870"
-      },
-      {
-        "code": "H03",
-        "nombre": "🐉 Lanza de Agujero Negro 🔥🔥",
-        "dano": 2000,
-        "precio": 1000000,
-        "uid": "mvd1l7xl324"
-      },
-      {
-        "code": "L14",
-        "nombre": "Guantes Legendarios",
-        "defensa": 450,
-        "precio": 100000,
-        "uid": "mvd1l7xl116"
-      },
-      {
-        "code": "H03",
-        "nombre": "🐉 Lanza de Agujero Negro 🔥🔥",
-        "dano": 2000,
-        "precio": 1000000,
-        "uid": "mvd1l7xl324"
-      },
-      {
-        "code": "Z09",
-        "nombre": "Espadón de Acero",
-        "dano": 32,
-        "precio": 5000,
-        "uid": "mvop2nma312"
-      },
-      {
-        "code": "L10",
-        "nombre": "Hacha de Mano Divina",
-        "dano": 880,
-        "precio": 100000,
-        "uid": "mvop2nma462"
-      },
-      {
-        "code": "L19",
-        "nombre": "Casco del Olimpo",
-        "defensa": 495,
-        "precio": 100000,
-        "uid": "mvop2nmb180"
-      },
-      {
-        "code": "L04",
-        "nombre": "Arco del Fénix",
-        "dano": 800,
-        "precio": 100000,
-        "uid": "mvop2nmb899"
-      },
-      {
-        "code": "F06",
-        "nombre": "🛡️ Armadura del Guardián Celestial 🌌✨",
-        "defensa": 1500,
-        "precio": 500000,
-        "uid": "mvvtc2fd827"
-      },
-      {
-        "code": "L02",
-        "nombre": "Hacha del Apocalipsis",
-        "dano": 850,
-        "precio": 100000,
-        "uid": "mvvtc2fd719"
-      },
-      {
-        "code": "L17",
-        "nombre": "Pantalones Legendarios",
-        "defensa": 480,
-        "precio": 100000,
-        "uid": "mvwlwpq4579"
-      },
-      {
-        "code": "L02",
-        "nombre": "Hacha del Apocalipsis",
-        "dano": 850,
-        "precio": 100000,
-        "uid": "mvvtc2fd719"
-      },
-      {
-        "code": "F10",
-        "nombre": "⚡ Manto del Señor de las Tormentas 🌪️🌩️",
-        "defensa": 1500,
-        "precio": 500000,
-        "uid": "mvwlwpq4843"
-      },
-      {
-        "code": "H01",
-        "nombre": "⚔️ Espada del Infinito 🌌💀",
-        "dano": 2000,
-        "precio": 1000000,
-        "uid": "mvwlwpq430"
-      },
-      {
-        "code": "Z11",
-        "nombre": "Escudo de Acero",
-        "defensa": 25,
-        "precio": 4500,
-        "uid": "mvx5i3nl111"
-      },
-      {
-        "code": "L06",
-        "nombre": "Espada Corta de los Dioses",
-        "dano": 830,
-        "precio": 100000,
-        "uid": "mvx5i3nl588"
-      }
-    ],
-    "lastDaily": 1793463592039,
-    "lastWork": 1792280588437,
-    "lastHunt": 1793496479635,
-    "lastMine": 1793496469096,
-    "lastFish": 1793496473541,
-    "lastDungeon": 1793496488960,
+    "inventario": [],
+    "lastDaily": 1797449140209,
+    "lastWork": 1797449137615,
+    "lastHunt": 1797449132082,
+    "lastMine": 1797449123807,
+    "lastFish": 1797449128502,
+    "lastDungeon": 1797449146617,
     "lastGuildMission": 0,
     "nick": "Romeo celestial",
     "gremio": "Aventureros",
@@ -4270,7 +3824,7 @@
     ],
     "profecion": null,
     "lid": "65919745306692@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "homeChest": [],
     "hasHouse": true,
     "enCasa": true,
@@ -4278,7 +3832,7 @@
       "nivel": 447,
       "atk": 8970,
       "hp": 42700,
-      "lastKO": 1789148114961
+      "lastKO": 1797282300288
     },
     "misionesCooldown": {
       "flores": 1787833427343,
@@ -4293,8 +3847,8 @@
     },
     "manaMax": 4190,
     "lastManaRegen": 0,
-    "inmunidadKO": true,
-    "inmunidadKOStart": 1789148123697,
+    "inmunidadKO": false,
+    "inmunidadKOStart": 0,
     "mascotas": [],
     "academia": {
       "especialidades": {
@@ -4368,48 +3922,48 @@
         "50": 1790394544680,
         "60": 1790394537396,
         "70": 1790394528509,
-        "80": 1790394523531,
-        "90": 1790394506245,
-        "100": 1790523242325,
-        "110": 1790523218774,
-        "120": 1790523207865,
-        "130": 1790523199050,
-        "140": 1790523187000,
-        "150": 1790523178758,
-        "160": 1790523168785,
-        "170": 1790523151428,
-        "180": 1790523143030,
-        "190": 1790523133408,
-        "200": 1790523116667,
-        "210": 1790523101055,
-        "220": 1790523083805,
-        "230": 1790523070977,
-        "240": 1790523040982,
-        "250": 1790523028001,
-        "260": 1790523017871,
-        "270": 1790523001059,
-        "280": 1790522986956,
-        "290": 1790522975657,
-        "300": 1790522962242,
-        "310": 1790522953575,
-        "320": 1790522938255,
-        "330": 1790522922287,
-        "340": 1790641444259,
-        "350": 1790641427227,
-        "360": 1790641141828,
-        "370": 1790641096782,
-        "380": 1790641025855,
-        "390": 1790641015195,
-        "400": 1790640961291,
-        "410": 1790640945850,
-        "420": 1790640891135,
-        "430": 1790640869871
+        "80": 1797283641095,
+        "90": 1797283629640,
+        "100": 1797283612834,
+        "110": 1797283603172,
+        "120": 1797283584541,
+        "130": 1797283572423,
+        "140": 1797283561889,
+        "150": 1797283550460,
+        "160": 1797283538920,
+        "170": 1797283526578,
+        "180": 1797283519195,
+        "190": 1797283511115,
+        "200": 1797283002195,
+        "210": 1797283046253,
+        "220": 1797283055305,
+        "230": 1797283082140,
+        "240": 1797283095002,
+        "250": 1797283109783,
+        "260": 1797283125490,
+        "270": 1797283141033,
+        "280": 1797283162007,
+        "290": 1797283185357,
+        "300": 1797283193164,
+        "310": 1797283325547,
+        "320": 1797283336835,
+        "330": 1797283362440,
+        "340": 1797283372856,
+        "350": 1797283389201,
+        "360": 1797283400265,
+        "370": 1797283416139,
+        "380": 1797283430845,
+        "390": 1797283438855,
+        "400": 1797283448913,
+        "410": 1797283695509,
+        "420": 1797283721361,
+        "430": 1797283743577
       }
     },
     "limitBreaker": {
       "unlocked": true,
-      "active": false,
-      "lastTick": 0
+      "active": true,
+      "lastTick": 1797449354118
     },
     "itemBox": {
       "code": "IB6",
@@ -4422,7 +3976,7 @@
   },
   "231108700590308@lid": {
     "nivel": 1185,
-    "xp": 2390,
+    "xp": 2690,
     "hp": 25775,
     "hpMax": 23770,
     "mana": 12750,
@@ -4649,7 +4203,7 @@
     ],
     "profecion": null,
     "lid": "231108700590308@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "homeChest": [
       {
         "uid": "mg34oue6d38o2s",
@@ -4682,7 +4236,7 @@
       "nivel": 300,
       "atk": 6030,
       "hp": 30100,
-      "lastKO": 1789148095095
+      "lastKO": 1797271785104
     },
     "misionesCooldown": {
       "flores": 1789147377360,
@@ -4697,7 +4251,7 @@
     },
     "manaMax": 1750,
     "inmunidadKO": true,
-    "inmunidadKOStart": 1789148373843,
+    "inmunidadKOStart": 1797282309309,
     "lastManaRegen": 0,
     "academia": {
       "especialidades": {
@@ -5095,7 +4649,7 @@
     ],
     "profecion": null,
     "lid": "276051070587130@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "homeChest": [
       {
         "code": "P1",
@@ -5268,7 +4822,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "3625550801@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1755955598770,
     "manaMax": 40
@@ -5297,7 +4851,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "5493625550801@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1755955630685,
     "manaMax": 420
@@ -5410,7 +4964,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "171605586141203@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": 90,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789148285674,
@@ -5447,7 +5001,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "193686298173471@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787840102508,
     "manaMax": null
@@ -5483,7 +5037,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "223265704439840@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758123142464,
     "manaMax": 40
@@ -5563,7 +5117,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "110986719670373@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788316379679,
     "manaMax": 150
@@ -5592,7 +5146,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "55800735232010@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1755964755786,
     "manaMax": 50
@@ -5621,7 +5175,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "233942959579163@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789148173523,
     "manaMax": 10
@@ -5650,7 +5204,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "90624380432443@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756049553320
   },
@@ -5678,7 +5232,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "217257162600661@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756050372881,
     "manaMax": null
@@ -5707,7 +5261,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "18232840827114@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756050388618
   },
@@ -5735,7 +5289,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "17351818915976@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756050395568,
     "manaMax": null,
@@ -5748,7 +5302,7 @@
   },
   "15492618166445@lid": {
     "nivel": 7,
-    "xp": 40,
+    "xp": 240,
     "hp": 220,
     "hpMax": 220,
     "mana": 160,
@@ -5770,9 +5324,9 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "15492618166445@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
-    "inmunidadKOStart": 1789148225666,
+    "inmunidadKOStart": 1797449393111,
     "manaMax": 30
   },
   "158566300254308@lid": {
@@ -5799,7 +5353,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "158566300254308@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756070477048
   },
@@ -5840,7 +5394,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "209633494999104@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773774953219,
     "manaMax": 40
@@ -5869,7 +5423,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "276051070597130@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756129830130
   },
@@ -5897,7 +5451,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "127753852563539@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756254581933
   },
@@ -5938,7 +5492,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "153373315743771@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756261555798,
     "mascotaEquipada": {
@@ -6213,7 +5767,7 @@
     ],
     "profecion": null,
     "lid": "88262081273896@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759093332659,
     "manaMax": 450,
@@ -6277,7 +5831,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "222643101909077@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756267518637,
     "manaMax": null
@@ -6306,7 +5860,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "49705807536244@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789148258788,
     "manaMax": null
@@ -6335,7 +5889,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "263569610383412@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756267542448
   },
@@ -6363,7 +5917,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "276051070587130276051070587130@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756335369487
   },
@@ -6415,7 +5969,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "224773305045001@lid": {
     "nivel": 4,
@@ -6441,7 +5995,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "224773305045001@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756506312731,
     "manaMax": 20
@@ -6470,7 +6024,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "62964254163090@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511228376
   },
@@ -6498,7 +6052,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "227590837153821@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511262220
   },
@@ -6526,7 +6080,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "92424139472985@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511267204
   },
@@ -6554,7 +6108,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "78735860596930@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511273170
   },
@@ -6582,7 +6136,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "141554186457341@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511321124,
     "manaMax": null
@@ -6611,7 +6165,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "67916569518178@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511338325
   },
@@ -6639,7 +6193,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "162741092405487@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511351527
   },
@@ -6667,7 +6221,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "221693930950900@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511359750
   },
@@ -6695,7 +6249,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "77855509708967@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511443014,
     "manaMax": null
@@ -6724,7 +6278,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "78486886731791@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511447697,
     "manaMax": null
@@ -6753,7 +6307,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "4849689178278@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511452399
   },
@@ -6781,14 +6335,14 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "116750448365745@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1756511458807,
     "manaMax": null
   },
   "122604958572601@lid": {
     "nivel": 135,
-    "xp": 8119,
+    "xp": 8319,
     "hp": 3600,
     "hpMax": 2770,
     "mana": 1500,
@@ -6822,7 +6376,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "122604958572601@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "homeChest": [],
     "hasHouse": true,
     "enCasa": true,
@@ -6830,13 +6384,13 @@
       "nivel": 45,
       "atk": 930,
       "hp": 2500,
-      "lastKO": 1789148301628
+      "lastKO": 1797449343288
     },
     "misionesCooldown": {},
     "manaMax": 1430,
     "lastManaRegen": 0,
     "inmunidadKO": true,
-    "inmunidadKOStart": 1789148309045,
+    "inmunidadKOStart": 1797449362205,
     "mascotas": [],
     "academia": {
       "especialidades": {
@@ -7339,7 +6893,7 @@
     ],
     "profecion": null,
     "lid": "98629712916662@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1786904238468,
     "manaMax": 3820,
@@ -7433,7 +6987,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "81325356806354@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984476313,
     "manaMax": null
@@ -7511,7 +7065,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "257762713976981@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": 30,
     "misionesCooldown": {},
     "inmunidadKO": true,
@@ -7565,7 +7119,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "50000000@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "2000@lid": {
     "nivel": 1,
@@ -7615,7 +7169,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "2000@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "62629297029213@lid": {
     "nivel": 2,
@@ -7665,7 +7219,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "62629297029213@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1757269611824,
     "manaMax": null
@@ -7718,7 +7272,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "65958299332723@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": null,
     "inmunidadKO": true,
     "inmunidadKOStart": 1757629511697
@@ -7771,7 +7325,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14337221603524@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "251574085488879@lid": {
     "nivel": 6,
@@ -7821,7 +7375,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "251574085488879@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": 20,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004237469
@@ -8294,7 +7848,7 @@
     ],
     "profecion": null,
     "lid": "5373641670712@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": 3680,
     "totalHP": 100,
     "inmunidadKO": false,
@@ -8359,7 +7913,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "5492944800960@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758167168445,
     "manaMax": null
@@ -8420,7 +7974,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "3999302435071@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": false,
     "inmunidadKOStart": 0,
     "manaMax": 310
@@ -8544,7 +8098,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "57818866524178@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": 80,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758638313820,
@@ -8643,7 +8197,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "10505506812054@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": 170,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758896659490
@@ -8696,7 +8250,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "184769694458032@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758661831277,
     "manaMax": 10
@@ -8749,7 +8303,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "203414063562988@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758682324043,
     "manaMax": null
@@ -8802,7 +8356,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "573116078363@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758682870872,
     "manaMax": null
@@ -8855,7 +8409,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "231520212123708@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758684615296,
     "manaMax": null
@@ -8908,7 +8462,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "2405819261102@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758743645665,
     "manaMax": null
@@ -9230,7 +8784,7 @@
     ],
     "profecion": null,
     "lid": "144886577786983@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": 550,
     "totalHP": 100,
     "misionesCooldown": {
@@ -9292,7 +8846,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "136121036099694@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758755031676,
     "manaMax": 10
@@ -9345,7 +8899,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "10000000@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "182175953584164@lid": {
     "nivel": 2,
@@ -9395,7 +8949,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "182175953584164@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1758809376196,
     "manaMax": null
@@ -9448,7 +9002,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "228823425646649@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": null
   },
   "905957280@lid": {
@@ -9499,7 +9053,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "905957280@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759001852426,
     "manaMax": null
@@ -9591,7 +9145,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "178426245845200@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759181858580,
     "manaMax": 180,
@@ -9646,7 +9200,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "22368743329988@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004127027,
     "manaMax": null
@@ -9699,7 +9253,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "127354974269496@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004132430,
     "manaMax": null
@@ -9752,7 +9306,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "165249588179179@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004145101,
     "manaMax": null
@@ -9805,7 +9359,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "151917456052477@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004204593,
     "manaMax": null
@@ -9858,7 +9412,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "45024460951787@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004213355,
     "manaMax": null
@@ -9911,7 +9465,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "186955648245920@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004220885,
     "manaMax": null
@@ -9964,7 +9518,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "47515793657983@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004373700,
     "manaMax": null
@@ -10017,7 +9571,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "86196336197832@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004395474,
     "manaMax": null
@@ -10070,7 +9624,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "221513575882872@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004420562,
     "manaMax": null
@@ -10123,7 +9677,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "3544052703487@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004451175,
     "manaMax": null
@@ -10176,7 +9730,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "3436628181035@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004465546,
     "manaMax": null
@@ -10229,7 +9783,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "125147377852547@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004478283,
     "manaMax": null
@@ -10282,7 +9836,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "129278566002851@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004509075,
     "manaMax": null
@@ -10335,7 +9889,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "5493625520158@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759004809980,
     "manaMax": null
@@ -10388,7 +9942,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "5492944109890@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759010549569,
     "manaMax": null
@@ -10441,7 +9995,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "999745637@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759038513265,
     "manaMax": 130
@@ -10494,7 +10048,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "237370427322546@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": null,
     "misionesCooldown": {},
     "inmunidadKO": true,
@@ -10548,7 +10102,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "99999999@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "1000000@lid": {
     "nivel": 1,
@@ -10598,7 +10152,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1000000@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "8987644579@lid": {
     "nivel": 51,
@@ -10648,7 +10202,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "8987644579@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759108178732,
     "manaMax": 340
@@ -10701,7 +10255,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "30872594071641@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759271999497,
     "manaMax": null
@@ -10754,7 +10308,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "3974382763@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759365158587,
     "manaMax": 180
@@ -10807,7 +10361,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "87660903284740@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1759378567032,
     "manaMax": null
@@ -10860,7 +10414,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "280191419027658@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "62178895855731@lid": {
     "nivel": 3,
@@ -10922,7 +10476,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "62178895855731@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -10981,7 +10535,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "259635453935764@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "179955354886313@lid": {
     "nivel": 1,
@@ -11072,7 +10626,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "179955354886313@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "lastManaRegen": 0
   },
   "48589048967241@lid": {
@@ -11146,7 +10700,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "48589048967241@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": null,
     "misionesCooldown": {}
   },
@@ -11198,7 +10752,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "20929845440635@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": null,
     "inmunidadKO": true,
     "inmunidadKOStart": 1771813590549
@@ -11251,7 +10805,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "183777892507784@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1771864183009,
     "manaMax": null
@@ -11304,7 +10858,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "130825307832455@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1771864204332,
     "manaMax": null
@@ -11357,7 +10911,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "66306225217757@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1771864230336,
     "manaMax": null
@@ -11410,7 +10964,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "246256882462769@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": null
   },
   "193093643059248@lid": {
@@ -11461,7 +11015,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "193093643059248@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": null
   },
   "79156918399062@lid": {
@@ -11512,7 +11066,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "79156918399062@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "45797873848505@lid": {
     "nivel": 1,
@@ -11562,7 +11116,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "45797873848505@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "8285663006882@lid": {
     "nivel": 2,
@@ -11612,7 +11166,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "8285663006882@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1772311728232,
     "manaMax": null
@@ -11665,7 +11219,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223211@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1772792547595,
     "manaMax": 70
@@ -11718,7 +11272,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "728263@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "627262@lid": {
     "nivel": 1,
@@ -11768,7 +11322,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "627262@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "727262@lid": {
     "nivel": 2,
@@ -11818,7 +11372,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "727262@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1772914461457,
     "manaMax": null
@@ -11871,7 +11425,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "54941439803441@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": false,
     "inmunidadKOStart": 0,
     "ancestral": {
@@ -12083,7 +11637,7 @@
     ],
     "profecion": null,
     "lid": "149834698879187@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -12156,7 +11710,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "37302495653948@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": 30,
     "inmunidadKO": false,
     "inmunidadKOStart": 0,
@@ -12215,7 +11769,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "257062802079856@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "manaMax": null,
     "ancestral": {
       "floor": 0,
@@ -12272,7 +11826,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "124382370382065@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "2@lid": {
     "nivel": 5,
@@ -12322,7 +11876,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "2@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773655666587
   },
@@ -12374,7 +11928,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "45@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937821841
   },
@@ -12426,7 +11980,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "98016153309436@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -12482,7 +12036,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "241355804655651@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984421106
   },
@@ -12534,7 +12088,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "38053578064008@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -12652,7 +12206,7 @@
     ],
     "profecion": null,
     "lid": "263178902593620@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -12714,7 +12268,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "50000@lid",
-    "lastRegen": 1796263353408
+    "lastRegen": 1797665553408
   },
   "145617057787995@lid": {
     "nivel": 2,
@@ -12764,7 +12318,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "145617057787995@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": false,
     "inmunidadKOStart": 0,
     "ancestral": {
@@ -12828,7 +12382,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "236863872880757@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1776656439550
   },
@@ -12880,7 +12434,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "161787676729345@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984396037
   },
@@ -12932,7 +12486,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "172331267805199@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984401977
   },
@@ -12984,7 +12538,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "262697480372439@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984430384
   },
@@ -13036,7 +12590,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "227543592472802@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984445342
   },
@@ -13088,7 +12642,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "192273522417671@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984463245
   },
@@ -13140,7 +12694,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "142275170545667@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984469090
   },
@@ -13192,7 +12746,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "121719993970715@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984488555
   },
@@ -13244,7 +12798,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "79092040892514@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984503341
   },
@@ -13296,7 +12850,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "245290615443629@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984517629
   },
@@ -13348,7 +12902,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "249761491894337@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984522333
   },
@@ -13400,7 +12954,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "82961739284568@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984533041
   },
@@ -13452,7 +13006,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "273856275165243@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984540640
   },
@@ -13504,7 +13058,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "158051055185970@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984545408
   },
@@ -13556,7 +13110,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "223394687627504@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984554785
   },
@@ -13608,7 +13162,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "199170770108585@lid",
-    "lastRegen": 1796263353408,
+    "lastRegen": 1797665553408,
     "inmunidadKO": true,
     "inmunidadKOStart": 1773984562078
   },
@@ -13754,7 +13308,7 @@
     ],
     "profecion": null,
     "lid": "143855684976735@lid",
-    "lastRegen": 489992400000,
+    "lastRegen": 566168400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1776656354322,
     "misionesCooldown": {
@@ -13843,7 +13397,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "92316412989548@lid",
-    "lastRegen": 489585600000,
+    "lastRegen": 565761600000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -13901,7 +13455,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "97337414291537@lid",
-    "lastRegen": 489456000000,
+    "lastRegen": 565632000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774590714079
   },
@@ -13953,7 +13507,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "9354505891930@lid",
-    "lastRegen": 489456000000,
+    "lastRegen": 565632000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774814713765
   },
@@ -14005,7 +13559,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "190821504651423@lid",
-    "lastRegen": 489456000000,
+    "lastRegen": 565632000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774590739258
   },
@@ -14057,7 +13611,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "169479896100874@lid",
-    "lastRegen": 489456000000,
+    "lastRegen": 565632000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774590748765
   },
@@ -14109,7 +13663,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "118584130936968@lid",
-    "lastRegen": 489452400000,
+    "lastRegen": 565628400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774590760048
   },
@@ -14161,7 +13715,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "55757970133067@lid",
-    "lastRegen": 489452400000,
+    "lastRegen": 565628400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774590771405
   },
@@ -14213,7 +13767,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "272537887985717@lid",
-    "lastRegen": 489452400000,
+    "lastRegen": 565628400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774590782499
   },
@@ -14265,7 +13819,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "185496013680698@lid",
-    "lastRegen": 489452400000,
+    "lastRegen": 565628400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774590792523
   },
@@ -14317,7 +13871,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "107374383738983@lid",
-    "lastRegen": 489452400000,
+    "lastRegen": 565628400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1774590804232
   },
@@ -14369,7 +13923,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "236911016812582@lid",
-    "lastRegen": 470548800000
+    "lastRegen": 546724800000
   },
   "220877484482798@lid": {
     "nivel": 2,
@@ -14419,7 +13973,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "220877484482798@lid",
-    "lastRegen": 405424800000,
+    "lastRegen": 481600800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1776716440155,
     "ancestral": {
@@ -14594,7 +14148,7 @@
     ],
     "profecion": null,
     "lid": "245255819509838@lid",
-    "lastRegen": 327528000000,
+    "lastRegen": 403704000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790355685200,
     "ancestral": {
@@ -14668,7 +14222,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "99549406298250@lid",
-    "lastRegen": 327506400000,
+    "lastRegen": 403682400000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -14883,7 +14437,7 @@
     ],
     "profecion": null,
     "lid": "234003441414306@lid",
-    "lastRegen": 327499200000,
+    "lastRegen": 403675200000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -14963,7 +14517,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "107417853493268@lid",
-    "lastRegen": 326930400000,
+    "lastRegen": 403106400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519516347,
     "ancestral": {
@@ -15021,7 +14575,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "114469619421350@lid",
-    "lastRegen": 324403200000,
+    "lastRegen": 400579200000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -15106,7 +14660,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "245647030648922@lid",
-    "lastRegen": 323550000000,
+    "lastRegen": 399726000000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -15163,7 +14717,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "179216737898668@lid",
-    "lastRegen": 323499600000,
+    "lastRegen": 399675600000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -15219,7 +14773,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "114440007610596@lid",
-    "lastRegen": 322923600000
+    "lastRegen": 399099600000
   },
   "178482164289564@lid": {
     "nivel": 2,
@@ -15269,7 +14823,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "178482164289564@lid",
-    "lastRegen": 322923600000
+    "lastRegen": 399099600000
   },
   "208512189780056@lid": {
     "nivel": 1,
@@ -15319,7 +14873,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "208512189780056@lid",
-    "lastRegen": 316666800000
+    "lastRegen": 392842800000
   },
   "104974017114252@lid": {
     "nivel": 1,
@@ -15369,7 +14923,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "104974017114252@lid",
-    "lastRegen": 314208000000,
+    "lastRegen": 390384000000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -15426,7 +14980,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "12339608834152@lid",
-    "lastRegen": 314190000000,
+    "lastRegen": 390366000000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -15483,7 +15037,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "112541682389087@lid",
-    "lastRegen": 313336800000,
+    "lastRegen": 389512800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789148184256
   },
@@ -15535,7 +15089,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "241502252982276@lid",
-    "lastRegen": 313336800000,
+    "lastRegen": 389512800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789148162639
   },
@@ -15587,7 +15141,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "177112187191364@lid",
-    "lastRegen": 313336800000,
+    "lastRegen": 389512800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787944225224
   },
@@ -15639,7 +15193,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "49869033083013@lid",
-    "lastRegen": 313336800000,
+    "lastRegen": 389512800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789148251333
   },
@@ -15691,7 +15245,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "61091732287517@lid",
-    "lastRegen": 313333200000,
+    "lastRegen": 389509200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787174374914
   },
@@ -15743,7 +15297,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "78718647164973@lid",
-    "lastRegen": 313333200000,
+    "lastRegen": 389509200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789148237631
   },
@@ -15795,7 +15349,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "196448230629554@lid",
-    "lastRegen": 299102400000,
+    "lastRegen": 375278400000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -15851,7 +15405,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "218966173708318@lid",
-    "lastRegen": 290926800000,
+    "lastRegen": 367102800000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -15975,7 +15529,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "9590729130179@lid",
-    "lastRegen": 288806400000,
+    "lastRegen": 364982400000,
     "inmunidadKO": false,
     "inmunidadKOStart": 0,
     "misionesCooldown": {}
@@ -16028,7 +15582,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "255649355153654@lid",
-    "lastRegen": 288104400000,
+    "lastRegen": 364280400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787867641311,
     "ancestral": {
@@ -16086,7 +15640,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "79263722168453@lid",
-    "lastRegen": 285480000000,
+    "lastRegen": 361656000000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -16144,7 +15698,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "142232112@lid",
-    "lastRegen": 284655600000,
+    "lastRegen": 360831600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424232768
   },
@@ -16196,7 +15750,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "142232118@lid",
-    "lastRegen": 284655600000,
+    "lastRegen": 360831600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424237330
   },
@@ -16248,7 +15802,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "142232111@lid",
-    "lastRegen": 284655600000,
+    "lastRegen": 360831600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424240917
   },
@@ -16300,7 +15854,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1422321122@lid",
-    "lastRegen": 284655600000,
+    "lastRegen": 360831600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424244701
   },
@@ -16352,7 +15906,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1422321121@lid",
-    "lastRegen": 284655600000,
+    "lastRegen": 360831600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424250066
   },
@@ -16404,7 +15958,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1422321134@lid",
-    "lastRegen": 284655600000,
+    "lastRegen": 360831600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424253240
   },
@@ -16456,7 +16010,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "142232119@lid",
-    "lastRegen": 284652000000,
+    "lastRegen": 360828000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424260785
   },
@@ -16508,7 +16062,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "142232110@lid",
-    "lastRegen": 284652000000,
+    "lastRegen": 360828000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424267739
   },
@@ -16560,7 +16114,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1422321183@lid",
-    "lastRegen": 284652000000,
+    "lastRegen": 360828000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424273927
   },
@@ -16612,7 +16166,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1422321172@lid",
-    "lastRegen": 284652000000,
+    "lastRegen": 360828000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424277580
   },
@@ -16664,7 +16218,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223211938@lid",
-    "lastRegen": 284652000000,
+    "lastRegen": 360828000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424280631
   },
@@ -16716,7 +16270,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223211721@lid",
-    "lastRegen": 284652000000,
+    "lastRegen": 360828000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424283305
   },
@@ -16768,7 +16322,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1422321173@lid",
-    "lastRegen": 284652000000,
+    "lastRegen": 360828000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424286022
   },
@@ -16820,18 +16374,18 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "142232112728@lid",
-    "lastRegen": 284652000000,
+    "lastRegen": 360828000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787424288892
   },
   "276841428475972@lid": {
     "nivel": 1054,
-    "xp": 61792,
+    "xp": 62289,
     "hp": 23215,
     "hpMax": 21160,
     "mana": 11845,
     "manamax": 11035,
-    "monedas": 1099281821213,
+    "monedas": 1099281822546,
     "arma": {
       "code": "X03",
       "nombre": "🐲🔥 Lanza del Dragón Ancestral del Vacío 🌌⚡",
@@ -16867,6 +16421,13 @@
         "dano": 10,
         "precio": 1000,
         "uid": "mu8kxamo497"
+      },
+      {
+        "code": "C04",
+        "nombre": "Arco Básico",
+        "dano": 9,
+        "precio": 900,
+        "uid": "mxqzmrsr739"
       }
     ],
     "academia": {
@@ -17137,7 +16698,7 @@
     ],
     "profecion": null,
     "lid": "276841428475972@lid",
-    "lastRegen": 284439600000,
+    "lastRegen": 360615600000,
     "ancestral": {
       "floor": 279,
       "inside": true,
@@ -17241,7 +16802,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "33299200221204@lid",
-    "lastRegen": 283968000000
+    "lastRegen": 360144000000
   },
   "28291016728826@lid": {
     "nivel": 3,
@@ -17291,7 +16852,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "28291016728826@lid",
-    "lastRegen": 283946400000,
+    "lastRegen": 360122400000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -17347,7 +16908,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "200463572009177@lid",
-    "lastRegen": 283107600000,
+    "lastRegen": 359283600000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -17408,7 +16969,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "121096753950778@lid",
-    "lastRegen": 280047600000,
+    "lastRegen": 356223600000,
     "misionesCooldown": {},
     "ancestral": {
       "floor": 0,
@@ -17472,7 +17033,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "271111338107113@lid",
-    "lastRegen": 279986400000,
+    "lastRegen": 356162400000,
     "misionesCooldown": {},
     "ancestral": {
       "floor": 0,
@@ -17531,7 +17092,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "18563503018062@lid",
-    "lastRegen": 279936000000,
+    "lastRegen": 356112000000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -17589,7 +17150,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "114989209788639@lid",
-    "lastRegen": 279918000000,
+    "lastRegen": 356094000000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -17714,7 +17275,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "6005102518344@lid",
-    "lastRegen": 279406800000,
+    "lastRegen": 355582800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789148780673,
     "ancestral": {
@@ -17772,7 +17333,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "82240067379222@lid",
-    "lastRegen": 279302400000,
+    "lastRegen": 355478400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787869050313,
     "ancestral": {
@@ -17830,7 +17391,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "62239025438828@lid",
-    "lastRegen": 278463600000,
+    "lastRegen": 354639600000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -17893,7 +17454,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "157612767215805@lid",
-    "lastRegen": 278182800000,
+    "lastRegen": 354358800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787941753755,
     "ancestral": {
@@ -17951,7 +17512,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "150@lid",
-    "lastRegen": 273016800000
+    "lastRegen": 349192800000
   },
   "1000@lid": {
     "nivel": 1,
@@ -18001,7 +17562,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1000@lid",
-    "lastRegen": 273016800000
+    "lastRegen": 349192800000
   },
   "20783581675624@lid": {
     "nivel": 6,
@@ -18051,7 +17612,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "20783581675624@lid",
-    "lastRegen": 272800800000,
+    "lastRegen": 348976800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942707243,
     "lastManaRegen": 0,
@@ -18114,7 +17675,7 @@
     ],
     "profecion": null,
     "lid": "221482990985239@lid",
-    "lastRegen": 272797200000,
+    "lastRegen": 348973200000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -18181,7 +17742,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "236455733506091@lid",
-    "lastRegen": 272635200000,
+    "lastRegen": 348811200000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -18285,7 +17846,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "109349900939493@lid",
-    "lastRegen": 272628000000,
+    "lastRegen": 348804000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942810127,
     "ancestral": {
@@ -18447,7 +18008,7 @@
     ],
     "profecion": null,
     "lid": "86106259378288@lid",
-    "lastRegen": 272214000000,
+    "lastRegen": 348390000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790296250144,
     "ancestral": {
@@ -18518,7 +18079,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "136198395822277@lid",
-    "lastRegen": 271580400000,
+    "lastRegen": 347756400000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -18574,7 +18135,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "75600702238885@lid",
-    "lastRegen": 271580400000
+    "lastRegen": 347756400000
   },
   "243735149445210@lid": {
     "nivel": 44,
@@ -18704,7 +18265,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "243735149445210@lid",
-    "lastRegen": 270234000000,
+    "lastRegen": 346410000000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -18764,7 +18325,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "70708751294578@lid",
-    "lastRegen": 270223200000,
+    "lastRegen": 346399200000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -18822,7 +18383,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "165489468829852@lid",
-    "lastRegen": 269956800000,
+    "lastRegen": 346132800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942788204,
     "ancestral": {
@@ -18880,7 +18441,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "16162616250607@lid",
-    "lastRegen": 269654400000,
+    "lastRegen": 345830400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942803127,
     "ancestral": {
@@ -18938,7 +18499,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "177811646083282@lid",
-    "lastRegen": 269654400000,
+    "lastRegen": 345830400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787872245564
   },
@@ -18990,7 +18551,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "6593009717327@lid",
-    "lastRegen": 269654400000,
+    "lastRegen": 345830400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787872315935
   },
@@ -19042,7 +18603,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "111699969462391@lid",
-    "lastRegen": 269650800000,
+    "lastRegen": 345826800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942750108
   },
@@ -19094,7 +18655,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "132139601383556@lid",
-    "lastRegen": 269647200000,
+    "lastRegen": 345823200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942794307
   },
@@ -19146,7 +18707,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "16960876191761@lid",
-    "lastRegen": 269640000000,
+    "lastRegen": 345816000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787867570036
   },
@@ -19198,7 +18759,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "194403675201538@lid",
-    "lastRegen": 269640000000,
+    "lastRegen": 345816000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942613519
   },
@@ -19250,7 +18811,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "147330900729974@lid",
-    "lastRegen": 269640000000,
+    "lastRegen": 345816000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787677431086
   },
@@ -19302,7 +18863,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "144212569931942@lid",
-    "lastRegen": 269640000000,
+    "lastRegen": 345816000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942780631
   },
@@ -19354,7 +18915,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "236481637552331@lid",
-    "lastRegen": 269636400000,
+    "lastRegen": 345812400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942862344,
     "ancestral": {
@@ -19412,7 +18973,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "82683170410669@lid",
-    "lastRegen": 269632800000,
+    "lastRegen": 345808800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787872328105
   },
@@ -19464,7 +19025,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "93681960886315@lid",
-    "lastRegen": 269632800000,
+    "lastRegen": 345808800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787677526271
   },
@@ -19516,7 +19077,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "87918215487527@lid",
-    "lastRegen": 269276400000,
+    "lastRegen": 345452400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942793327,
     "ancestral": {
@@ -19574,7 +19135,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1422321@lid",
-    "lastRegen": 269182800000,
+    "lastRegen": 345358800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685202198
   },
@@ -19626,7 +19187,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223212@lid",
-    "lastRegen": 269182800000,
+    "lastRegen": 345358800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685207979
   },
@@ -19678,7 +19239,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223213@lid",
-    "lastRegen": 269182800000,
+    "lastRegen": 345358800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685211146
   },
@@ -19730,7 +19291,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223214@lid",
-    "lastRegen": 269182800000,
+    "lastRegen": 345358800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685215238
   },
@@ -19782,7 +19343,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223215@lid",
-    "lastRegen": 269182800000,
+    "lastRegen": 345358800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685223396
   },
@@ -19834,7 +19395,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223216@lid",
-    "lastRegen": 269182800000,
+    "lastRegen": 345358800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685246133
   },
@@ -19886,7 +19447,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223217@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685261181
   },
@@ -19938,7 +19499,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223218@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685265999
   },
@@ -19990,7 +19551,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223219@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685268914
   },
@@ -20042,7 +19603,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223210@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685273794
   },
@@ -20094,7 +19655,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223220@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685282549
   },
@@ -20146,7 +19707,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14223221@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685287586
   },
@@ -20198,7 +19759,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685293373
   },
@@ -20250,7 +19811,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "3@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685306531
   },
@@ -20302,7 +19863,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "4@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685310695
   },
@@ -20354,7 +19915,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "5@lid",
-    "lastRegen": 269179200000,
+    "lastRegen": 345355200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685315060
   },
@@ -20406,7 +19967,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "6@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685327378
   },
@@ -20458,7 +20019,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "7@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685331076
   },
@@ -20510,7 +20071,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "8@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685333276
   },
@@ -20562,7 +20123,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "9@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685336348
   },
@@ -20614,7 +20175,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "10@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685339054
   },
@@ -20666,7 +20227,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "11@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685341201
   },
@@ -20718,7 +20279,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "12@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685343517
   },
@@ -20770,7 +20331,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "13@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685346042
   },
@@ -20822,7 +20383,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "14@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685349622
   },
@@ -20874,7 +20435,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "15@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685356064
   },
@@ -20926,7 +20487,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "16@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685374374
   },
@@ -20978,7 +20539,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "17@lid",
-    "lastRegen": 269175600000,
+    "lastRegen": 345351600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685377059
   },
@@ -21030,7 +20591,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "18@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685381567
   },
@@ -21082,7 +20643,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "19@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685382172
   },
@@ -21134,7 +20695,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "20@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685382597
   },
@@ -21186,7 +20747,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "21@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685384404
   },
@@ -21238,7 +20799,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "22@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685386318
   },
@@ -21290,7 +20851,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "23@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685390681
   },
@@ -21342,7 +20903,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "24@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685391500
   },
@@ -21394,7 +20955,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "25@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685392063
   },
@@ -21446,7 +21007,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "26@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685394462
   },
@@ -21498,7 +21059,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "27@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685396753
   },
@@ -21550,7 +21111,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "28@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685398952
   },
@@ -21602,7 +21163,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "29@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685401193
   },
@@ -21654,7 +21215,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "30@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685403611
   },
@@ -21706,7 +21267,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "31@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685406561
   },
@@ -21758,7 +21319,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "32@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685408407
   },
@@ -21810,7 +21371,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "33@lid",
-    "lastRegen": 269172000000,
+    "lastRegen": 345348000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787685410719
   },
@@ -21876,7 +21437,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "179758037995711@lid",
-    "lastRegen": 268286400000,
+    "lastRegen": 344462400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790356305465,
     "ancestral": {
@@ -21934,7 +21495,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "111296057987117@lid",
-    "lastRegen": 268286400000,
+    "lastRegen": 344462400000,
     "inmunidadKO": false,
     "inmunidadKOStart": 0,
     "ancestral": {
@@ -21992,7 +21553,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "99807037272114@lid",
-    "lastRegen": 268286400000,
+    "lastRegen": 344462400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790296318941
   },
@@ -22044,7 +21605,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "107275649835043@lid",
-    "lastRegen": 268282800000,
+    "lastRegen": 344458800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787871672211
   },
@@ -22096,7 +21657,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "62011559964731@lid",
-    "lastRegen": 268282800000,
+    "lastRegen": 344458800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788059653823
   },
@@ -22148,7 +21709,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "107838206689376@lid",
-    "lastRegen": 268282800000,
+    "lastRegen": 344458800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788262513261
   },
@@ -22200,7 +21761,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "134557785391231@lid",
-    "lastRegen": 268282800000,
+    "lastRegen": 344458800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787859807118
   },
@@ -22252,7 +21813,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "138581599342822@lid",
-    "lastRegen": 268282800000,
+    "lastRegen": 344458800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787892877352
   },
@@ -22304,7 +21865,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "211604566233293@lid",
-    "lastRegen": 268282800000,
+    "lastRegen": 344458800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788065198198
   },
@@ -22356,7 +21917,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "217923067068531@lid",
-    "lastRegen": 268164000000,
+    "lastRegen": 344340000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942726183
   },
@@ -22408,7 +21969,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "125907436093568@lid",
-    "lastRegen": 268164000000,
+    "lastRegen": 344340000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942603234
   },
@@ -22460,7 +22021,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "218643950493817@lid",
-    "lastRegen": 268164000000,
+    "lastRegen": 344340000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787873717078
   },
@@ -22512,7 +22073,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "83240761196597@lid",
-    "lastRegen": 268160400000,
+    "lastRegen": 344336400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942732892
   },
@@ -22564,7 +22125,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "271610024059035@lid",
-    "lastRegen": 268160400000,
+    "lastRegen": 344336400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787702653639
   },
@@ -22616,7 +22177,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "174298664841395@lid",
-    "lastRegen": 268156800000,
+    "lastRegen": 344332800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942734850
   },
@@ -22668,7 +22229,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "135570827284573@lid",
-    "lastRegen": 268156800000,
+    "lastRegen": 344332800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787702694088
   },
@@ -22720,7 +22281,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "2023399420130@lid",
-    "lastRegen": 268156800000,
+    "lastRegen": 344332800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942803197
   },
@@ -22772,7 +22333,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "76592789381323@lid",
-    "lastRegen": 268153200000,
+    "lastRegen": 344329200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787872760268
   },
@@ -22824,7 +22385,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "240346487378028@lid",
-    "lastRegen": 268153200000,
+    "lastRegen": 344329200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942631050
   },
@@ -22876,7 +22437,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "275865749422325@lid",
-    "lastRegen": 268153200000,
+    "lastRegen": 344329200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787874002162
   },
@@ -22928,7 +22489,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "63849722044513@lid",
-    "lastRegen": 268149600000,
+    "lastRegen": 344325600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787874077259
   },
@@ -22980,7 +22541,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "183597084446802@lid",
-    "lastRegen": 268138800000,
+    "lastRegen": 344314800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788102636512
   },
@@ -23032,7 +22593,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "250014408437841@lid",
-    "lastRegen": 268138800000,
+    "lastRegen": 344314800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787703016388
   },
@@ -23084,7 +22645,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "199072472375362@lid",
-    "lastRegen": 268138800000,
+    "lastRegen": 344314800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788456035429,
     "ancestral": {
@@ -23142,7 +22703,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "100958239465674@lid",
-    "lastRegen": 268138800000,
+    "lastRegen": 344314800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788141586510
   },
@@ -23209,7 +22770,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "192479043309790@lid",
-    "lastRegen": 268135200000,
+    "lastRegen": 344311200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790355506198,
     "ancestral": {
@@ -23267,7 +22828,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "165653247955176@lid",
-    "lastRegen": 268135200000,
+    "lastRegen": 344311200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788456260042
   },
@@ -23319,7 +22880,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "23979523834095@lid",
-    "lastRegen": 268124400000,
+    "lastRegen": 344300400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942851822
   },
@@ -23371,7 +22932,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "277545333330140@lid",
-    "lastRegen": 268063200000,
+    "lastRegen": 344239200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787748605326
   },
@@ -23423,7 +22984,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "106068680151152@lid",
-    "lastRegen": 267652800000
+    "lastRegen": 343828800000
   },
   "10000@lid": {
     "nivel": 1,
@@ -23473,7 +23034,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "10000@lid",
-    "lastRegen": 267512400000
+    "lastRegen": 343688400000
   },
   "127135964487748@lid": {
     "nivel": 9,
@@ -23523,7 +23084,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "127135964487748@lid",
-    "lastRegen": 267289200000,
+    "lastRegen": 343465200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788833238169,
     "ancestral": {
@@ -23581,7 +23142,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "152669226295547@lid",
-    "lastRegen": 267289200000,
+    "lastRegen": 343465200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519634731
   },
@@ -23685,7 +23246,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "56114485940456@lid",
-    "lastRegen": 267289200000,
+    "lastRegen": 343465200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789680415364,
     "ancestral": {
@@ -23743,7 +23304,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "15642958778474@lid",
-    "lastRegen": 267285600000,
+    "lastRegen": 343461600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787717545455
   },
@@ -23795,7 +23356,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "264157836370079@lid",
-    "lastRegen": 267285600000,
+    "lastRegen": 343461600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787888891275
   },
@@ -23847,7 +23408,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "86475475525773@lid",
-    "lastRegen": 267282000000,
+    "lastRegen": 343458000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788102648987
   },
@@ -23899,7 +23460,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "126109651833004@lid",
-    "lastRegen": 265464000000,
+    "lastRegen": 341640000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519533948
   },
@@ -23951,7 +23512,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "180702209421427@lid",
-    "lastRegen": 264430800000
+    "lastRegen": 340606800000
   },
   "212407674769411@lid": {
     "nivel": 4,
@@ -24001,7 +23562,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "212407674769411@lid",
-    "lastRegen": 262594800000,
+    "lastRegen": 338770800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787971396845,
     "ancestral": {
@@ -24135,7 +23696,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "97887287533791@lid",
-    "lastRegen": 262594800000,
+    "lastRegen": 338770800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788297633738,
     "ancestral": {
@@ -24194,7 +23755,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "166293265244279@lid",
-    "lastRegen": 262594800000,
+    "lastRegen": 338770800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788618797048
   },
@@ -24246,7 +23807,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "109664071074033@lid",
-    "lastRegen": 262594800000,
+    "lastRegen": 338770800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787797079088
   },
@@ -24298,7 +23859,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "119537563344973@lid",
-    "lastRegen": 262594800000,
+    "lastRegen": 338770800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788488273252
   },
@@ -24350,7 +23911,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "137349530923171@lid",
-    "lastRegen": 262594800000,
+    "lastRegen": 338770800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790484329966
   },
@@ -24402,7 +23963,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "163642750296083@lid",
-    "lastRegen": 262594800000,
+    "lastRegen": 338770800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789236784873,
     "ancestral": {
@@ -24460,7 +24021,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "10811036717082@lid",
-    "lastRegen": 262594800000,
+    "lastRegen": 338770800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788753790091
   },
@@ -24512,7 +24073,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "168737101631511@lid",
-    "lastRegen": 262591200000,
+    "lastRegen": 338767200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787888911290
   },
@@ -24564,7 +24125,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "160967505780757@lid",
-    "lastRegen": 262591200000,
+    "lastRegen": 338767200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788102626602
   },
@@ -24616,7 +24177,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "10617830244483@lid",
-    "lastRegen": 262548000000,
+    "lastRegen": 338724000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942748193
   },
@@ -24668,7 +24229,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "117575115628616@lid",
-    "lastRegen": 262548000000,
+    "lastRegen": 338724000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942769476
   },
@@ -24720,7 +24281,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "97371304280269@lid",
-    "lastRegen": 262537200000,
+    "lastRegen": 338713200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787867599996
   },
@@ -24772,7 +24333,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "149821428072562@lid",
-    "lastRegen": 259934400000,
+    "lastRegen": 336110400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942878142
   },
@@ -24824,7 +24385,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "194708802412752@lid",
-    "lastRegen": 259794000000,
+    "lastRegen": 335970000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519497839,
     "ancestral": {
@@ -24882,7 +24443,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "188128593735845@lid",
-    "lastRegen": 259794000000,
+    "lastRegen": 335970000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788065201754
   },
@@ -24934,7 +24495,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "278954451710005@lid",
-    "lastRegen": 259790400000,
+    "lastRegen": 335966400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790296344036
   },
@@ -24986,7 +24547,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "90908016038031@lid",
-    "lastRegen": 259765200000,
+    "lastRegen": 335941200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787854367966
   },
@@ -25046,7 +24607,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "95525089112178@lid",
-    "lastRegen": 259765200000,
+    "lastRegen": 335941200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788834124664,
     "ancestral": {
@@ -25104,7 +24665,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "9642738462890@lid",
-    "lastRegen": 259765200000,
+    "lastRegen": 335941200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788834392798
   },
@@ -25156,7 +24717,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "8929622892628@lid",
-    "lastRegen": 259765200000,
+    "lastRegen": 335941200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788456219200
   },
@@ -25208,7 +24769,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "131529816703129@lid",
-    "lastRegen": 259761600000,
+    "lastRegen": 335937600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788223293438
   },
@@ -25260,7 +24821,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "156036715573414@lid",
-    "lastRegen": 259761600000,
+    "lastRegen": 335937600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788395968366,
     "ancestral": {
@@ -25318,7 +24879,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "63076577603737@lid",
-    "lastRegen": 259761600000,
+    "lastRegen": 335937600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788367035350
   },
@@ -25370,7 +24931,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "55586104307891@lid",
-    "lastRegen": 259455600000,
+    "lastRegen": 335631600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787957464249
   },
@@ -25422,7 +24983,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "38169726701658@lid",
-    "lastRegen": 259448400000,
+    "lastRegen": 335624400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788223656349
   },
@@ -25474,7 +25035,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "264733882097892@lid",
-    "lastRegen": 259444800000,
+    "lastRegen": 335620800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788065246188
   },
@@ -25526,7 +25087,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "215092666863740@lid",
-    "lastRegen": 259441200000,
+    "lastRegen": 335617200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788316241376
   },
@@ -25578,7 +25139,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "83404355805221@lid",
-    "lastRegen": 259437600000,
+    "lastRegen": 335613600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787859819289
   },
@@ -25630,7 +25191,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "115659912548508@lid",
-    "lastRegen": 258976800000,
+    "lastRegen": 335152800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942719005
   },
@@ -25682,7 +25243,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "131542533828706@lid",
-    "lastRegen": 258973200000,
+    "lastRegen": 335149200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942772098
   },
@@ -25734,7 +25295,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "206193461092575@lid",
-    "lastRegen": 258973200000,
+    "lastRegen": 335149200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787873653063
   },
@@ -25786,7 +25347,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "95580353224914@lid",
-    "lastRegen": 258969600000,
+    "lastRegen": 335145600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787867609011
   },
@@ -25838,7 +25399,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "220233222647816@lid",
-    "lastRegen": 258807600000,
+    "lastRegen": 334983600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787971346231
   },
@@ -25890,7 +25451,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "76429580595313@lid",
-    "lastRegen": 258728400000,
+    "lastRegen": 334904400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788834342347
   },
@@ -25942,7 +25503,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "279049008107640@lid",
-    "lastRegen": 258728400000,
+    "lastRegen": 334904400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787959109772
   },
@@ -25994,7 +25555,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "54305818198247@lid",
-    "lastRegen": 258724800000,
+    "lastRegen": 334900800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788322367043
   },
@@ -26046,7 +25607,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "21561423712327@lid",
-    "lastRegen": 258724800000,
+    "lastRegen": 334900800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788142018318
   },
@@ -26098,7 +25659,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "236442278199358@lid",
-    "lastRegen": 258721200000,
+    "lastRegen": 334897200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788065237640
   },
@@ -26150,7 +25711,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "5000000@lid",
-    "lastRegen": 258670800000
+    "lastRegen": 334846800000
   },
   "176484635435078@lid": {
     "nivel": 2,
@@ -26200,7 +25761,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "176484635435078@lid",
-    "lastRegen": 258663600000,
+    "lastRegen": 334839600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787872749423
   },
@@ -26252,7 +25813,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "232838783856747@lid",
-    "lastRegen": 258591600000,
+    "lastRegen": 334767600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787873955243
   },
@@ -26304,7 +25865,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "230425784008939@lid",
-    "lastRegen": 258588000000,
+    "lastRegen": 334764000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942769065
   },
@@ -26356,7 +25917,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "279835071008818@lid",
-    "lastRegen": 257907600000,
+    "lastRegen": 334083600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788223326893
   },
@@ -26408,7 +25969,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "137353171595364@lid",
-    "lastRegen": 257900400000,
+    "lastRegen": 334076400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519615924
   },
@@ -26460,7 +26021,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "340@lid",
-    "lastRegen": 257817600000
+    "lastRegen": 333993600000
   },
   "220246157852897@lid": {
     "nivel": 5,
@@ -26510,7 +26071,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "220246157852897@lid",
-    "lastRegen": 256467600000,
+    "lastRegen": 332643600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519511197
   },
@@ -26562,7 +26123,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "34@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937781074
   },
@@ -26614,7 +26175,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "35@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937784401
   },
@@ -26666,7 +26227,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "36@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937788275
   },
@@ -26718,7 +26279,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "37@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937793735
   },
@@ -26770,7 +26331,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "38@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937796277
   },
@@ -26822,7 +26383,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "39@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937799160
   },
@@ -26874,7 +26435,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "40@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937802214
   },
@@ -26926,7 +26487,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "41@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937805770
   },
@@ -26978,7 +26539,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "42@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937810108
   },
@@ -27030,7 +26591,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "43@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937814355
   },
@@ -27082,7 +26643,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "44@lid",
-    "lastRegen": 254973600000,
+    "lastRegen": 331149600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937818829
   },
@@ -27134,7 +26695,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "46@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937827858
   },
@@ -27186,7 +26747,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "47@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937828291
   },
@@ -27238,7 +26799,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "48@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937834103
   },
@@ -27290,7 +26851,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "49@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937837673
   },
@@ -27342,7 +26903,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "50@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937840969
   },
@@ -27394,7 +26955,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "51@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937843949
   },
@@ -27446,7 +27007,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "52@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937846659
   },
@@ -27498,7 +27059,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "53@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937849160
   },
@@ -27550,7 +27111,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "54@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937851779
   },
@@ -27602,7 +27163,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "55@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937855538
   },
@@ -27654,7 +27215,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "56@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937857738
   },
@@ -27706,7 +27267,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "57@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937860869
   },
@@ -27758,7 +27319,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "58@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937863754
   },
@@ -27810,7 +27371,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "59@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937866724
   },
@@ -27862,7 +27423,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "60@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937869815
   },
@@ -27914,7 +27475,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "61@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937873622
   },
@@ -27966,7 +27527,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "62@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937876290
   },
@@ -28018,7 +27579,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "63@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937878574
   },
@@ -28070,7 +27631,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "64@lid",
-    "lastRegen": 254970000000,
+    "lastRegen": 331146000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937881710
   },
@@ -28122,7 +27683,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "65@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937887375
   },
@@ -28174,7 +27735,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "66@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937889840
   },
@@ -28226,7 +27787,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "67@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937893044
   },
@@ -28278,7 +27839,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "68@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937894391
   },
@@ -28330,7 +27891,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "69@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937897842
   },
@@ -28382,7 +27943,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "70@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937900990
   },
@@ -28434,7 +27995,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "71@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937903529
   },
@@ -28486,7 +28047,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "72@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937906219
   },
@@ -28538,7 +28099,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "73@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937909631
   },
@@ -28590,7 +28151,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "74@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937913174
   },
@@ -28642,7 +28203,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "75@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937915808
   },
@@ -28694,7 +28255,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "76@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937918248
   },
@@ -28746,7 +28307,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "77@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937920799
   },
@@ -28798,7 +28359,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "78@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937923522
   },
@@ -28850,7 +28411,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "79@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937925589
   },
@@ -28902,7 +28463,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "80@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937928511
   },
@@ -28954,7 +28515,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "81@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937930795
   },
@@ -29006,7 +28567,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "82@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937932838
   },
@@ -29058,7 +28619,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "83@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937935080
   },
@@ -29110,7 +28671,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "84@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937937434
   },
@@ -29162,7 +28723,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "85@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937939722
   },
@@ -29214,7 +28775,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "86@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937941687
   },
@@ -29266,7 +28827,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "87@lid",
-    "lastRegen": 254966400000,
+    "lastRegen": 331142400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937944176
   },
@@ -29318,7 +28879,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "88@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937947356
   },
@@ -29370,7 +28931,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "89@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937949985
   },
@@ -29422,7 +28983,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "90@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937966151
   },
@@ -29474,7 +29035,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "91@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937967811
   },
@@ -29526,7 +29087,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "92@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937967874
   },
@@ -29578,7 +29139,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "93@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937967955
   },
@@ -29630,7 +29191,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "94@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937968024
   },
@@ -29682,7 +29243,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "95@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937968183
   },
@@ -29734,7 +29295,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "96@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937968271
   },
@@ -29786,7 +29347,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "97@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937970412
   },
@@ -29838,7 +29399,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "98@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937976338
   },
@@ -29890,7 +29451,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "99@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937979271
   },
@@ -29942,7 +29503,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "100@lid",
-    "lastRegen": 254962800000,
+    "lastRegen": 331138800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787937982135
   },
@@ -29994,7 +29555,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "226199485829303@lid",
-    "lastRegen": 254678400000,
+    "lastRegen": 330854400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1787942739265
   },
@@ -30046,7 +29607,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "168229808931067@lid",
-    "lastRegen": 251654400000,
+    "lastRegen": 327830400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788400520354,
     "ancestral": {
@@ -30104,7 +29665,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "18644453056636@lid",
-    "lastRegen": 239328000000,
+    "lastRegen": 315504000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788285372243,
     "ancestral": {
@@ -30162,7 +29723,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "105631180701779@lid",
-    "lastRegen": 238478400000,
+    "lastRegen": 314654400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788453723713
   },
@@ -30214,7 +29775,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "33531212369978@lid",
-    "lastRegen": 232833600000,
+    "lastRegen": 309009600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788391787681
   },
@@ -30266,7 +29827,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "65000169336868@lid",
-    "lastRegen": 232596000000,
+    "lastRegen": 308772000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788402298028
   },
@@ -30318,7 +29879,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "183451609227505@lid",
-    "lastRegen": 231112800000,
+    "lastRegen": 307288800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788420469972
   },
@@ -30370,7 +29931,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1160027066574@lid",
-    "lastRegen": 231112800000,
+    "lastRegen": 307288800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788455961103
   },
@@ -30422,7 +29983,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "42069926105220@lid",
-    "lastRegen": 231109200000,
+    "lastRegen": 307285200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788420508970
   },
@@ -30474,7 +30035,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "217776836862138@lid",
-    "lastRegen": 231109200000,
+    "lastRegen": 307285200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519644355
   },
@@ -30526,7 +30087,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "245887213289696@lid",
-    "lastRegen": 231105600000,
+    "lastRegen": 307281600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788618809263
   },
@@ -30578,7 +30139,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "108238175498490@lid",
-    "lastRegen": 231105600000,
+    "lastRegen": 307281600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519539382
   },
@@ -30630,7 +30191,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "31710364319888@lid",
-    "lastRegen": 231105600000,
+    "lastRegen": 307281600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788618815205
   },
@@ -30682,7 +30243,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "102332259905752@lid",
-    "lastRegen": 229842000000,
+    "lastRegen": 306018000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519522119
   },
@@ -30734,7 +30295,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "129704472387700@lid",
-    "lastRegen": 229111200000,
+    "lastRegen": 305287200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788488327929
   },
@@ -30786,7 +30347,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "1628144984176@lid",
-    "lastRegen": 229111200000,
+    "lastRegen": 305287200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519551034,
     "ancestral": {
@@ -30844,7 +30405,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "317894701195@lid",
-    "lastRegen": 228996000000,
+    "lastRegen": 305172000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788455772514
   },
@@ -30896,7 +30457,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "76270314479856@lid",
-    "lastRegen": 228992400000,
+    "lastRegen": 305168400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519527682
   },
@@ -30948,7 +30509,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "126882712420525@lid",
-    "lastRegen": 228988800000,
+    "lastRegen": 305164800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789933705731
   },
@@ -31000,7 +30561,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "41928141848691@lid",
-    "lastRegen": 228988800000,
+    "lastRegen": 305164800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519557668
   },
@@ -31052,7 +30613,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "178731440185370@lid",
-    "lastRegen": 228985200000,
+    "lastRegen": 305161200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788618828791
   },
@@ -31104,7 +30665,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "26474899865714@lid",
-    "lastRegen": 228985200000,
+    "lastRegen": 305161200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788455936003
   },
@@ -31156,7 +30717,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "4617962295512@lid",
-    "lastRegen": 228985200000,
+    "lastRegen": 305161200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788618843650
   },
@@ -31223,7 +30784,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "219073833111667@lid",
-    "lastRegen": 228981600000,
+    "lastRegen": 305157600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519586629
   },
@@ -31275,7 +30836,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "27088996315376@lid",
-    "lastRegen": 228981600000,
+    "lastRegen": 305157600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790296330167
   },
@@ -31327,7 +30888,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "59180941619385@lid",
-    "lastRegen": 228978000000,
+    "lastRegen": 305154000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788488379671
   },
@@ -31379,7 +30940,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "63960887910451@lid",
-    "lastRegen": 228974400000,
+    "lastRegen": 305150400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788488363321
   },
@@ -31461,7 +31022,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "240179604418572@lid",
-    "lastRegen": 228974400000,
+    "lastRegen": 305150400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790296518105,
     "ancestral": {
@@ -31519,7 +31080,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "178460974657720@lid",
-    "lastRegen": 228970800000,
+    "lastRegen": 305146800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788488395499
   },
@@ -31571,7 +31132,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "183120947105894@lid",
-    "lastRegen": 228970800000,
+    "lastRegen": 305146800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788456195612
   },
@@ -31623,7 +31184,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "15531054743748@lid",
-    "lastRegen": 228963600000,
+    "lastRegen": 305139600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788488348431
   },
@@ -31675,7 +31236,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "198032771567692@lid",
-    "lastRegen": 228956400000,
+    "lastRegen": 305132400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788618823507
   },
@@ -31727,7 +31288,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "86900442452029@lid",
-    "lastRegen": 228956400000,
+    "lastRegen": 305132400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788456437761
   },
@@ -31779,7 +31340,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "280491479556290@lid",
-    "lastRegen": 228952800000,
+    "lastRegen": 305128800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788519580667
   },
@@ -31831,7 +31392,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "132443973660694@lid",
-    "lastRegen": 228949200000,
+    "lastRegen": 305125200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788488320775
   },
@@ -31883,7 +31444,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "63656381415462@lid",
-    "lastRegen": 228949200000,
+    "lastRegen": 305125200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788456534508
   },
@@ -31935,7 +31496,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "98192095985901@lid",
-    "lastRegen": 228949200000,
+    "lastRegen": 305125200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1788456543491
   },
@@ -31996,7 +31557,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "6090565636349@lid",
-    "lastRegen": 199083600000
+    "lastRegen": 275259600000
   },
   "clanes": {
     "120363170281901951@g.us": {
@@ -32019,7 +31580,7 @@
       ],
       "espera": []
     },
-    "lastRegen": 1796263405772,
+    "lastRegen": 1797665605772,
     "hp": 0,
     "mana": 0
   },
@@ -32081,7 +31642,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "22746750816385@lid",
-    "lastRegen": 187974000000
+    "lastRegen": 264150000000
   },
   "205012546367489@lid": {
     "nivel": 2,
@@ -32133,7 +31694,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "205012546367489@lid",
-    "lastRegen": 184554000000,
+    "lastRegen": 260730000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789236776287
   },
@@ -32280,7 +31841,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "239904743239768@lid",
-    "lastRegen": 178189200000,
+    "lastRegen": 254365200000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -32289,13 +31850,13 @@
     }
   },
   "166357790404640@lid": {
-    "nivel": 30,
-    "xp": 815,
-    "hp": 695,
-    "hpMax": 680,
-    "mana": 435,
-    "manamax": 405,
-    "monedas": 202897552,
+    "nivel": 31,
+    "xp": 2473,
+    "hp": 715,
+    "hpMax": 700,
+    "mana": 445,
+    "manamax": 415,
+    "monedas": 202913377,
     "arma": null,
     "armadura": null,
     "itemBoxEquipado": null,
@@ -32321,6 +31882,27 @@
         "defensa": 7,
         "precio": 900,
         "uid": "mx6n81u8269"
+      },
+      {
+        "code": "C13",
+        "nombre": "Armadura de Cuero",
+        "defensa": 10,
+        "precio": 1200,
+        "uid": "mxn527lx172"
+      },
+      {
+        "code": "C14",
+        "nombre": "Guantes Básicos",
+        "defensa": 3,
+        "precio": 500,
+        "uid": "mxnlfzvo523"
+      },
+      {
+        "code": "F02",
+        "nombre": "☄️ Guadaña del Vacío Infinito 🌌💀",
+        "dano": 1500,
+        "precio": 500000,
+        "uid": "mxmwj32a353"
       }
     ],
     "lastClanExit": 0,
@@ -32382,11 +31964,11 @@
     "magiaBonus": 6.6000000000000005,
     "curacionBonus": 6,
     "precisionBonus": 4.5,
-    "lastDaily": 1793542619868,
+    "lastDaily": 1797272054993,
     "lastWork": 1789838826464,
-    "lastHunt": 1790012155069,
-    "lastMine": 1793542641130,
-    "lastFish": 1793542626073,
+    "lastHunt": 1797287971643,
+    "lastMine": 1797287967257,
+    "lastFish": 1797287963565,
     "lastDungeon": 1789839543445,
     "lastGuildMission": 0,
     "nick": "",
@@ -32397,7 +31979,7 @@
     ],
     "profecion": null,
     "lid": "166357790404640@lid",
-    "lastRegen": 175712400000,
+    "lastRegen": 251888400000,
     "ancestral": {
       "floor": 0,
       "inside": false,
@@ -32406,7 +31988,9 @@
     },
     "misionesCooldown": {
       "flores": 1789839691531
-    }
+    },
+    "inmunidadKO": true,
+    "inmunidadKOStart": 1797449413311
   },
   "193278578278604@lid": {
     "nivel": 31,
@@ -32566,7 +32150,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "193278578278604@lid",
-    "lastRegen": 159033600000,
+    "lastRegen": 235209600000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790461315256,
     "ancestral": {
@@ -32721,7 +32305,7 @@
     ],
     "profecion": null,
     "lid": "15595898720469@lid",
-    "lastRegen": 158104800000,
+    "lastRegen": 234280800000,
     "inmunidadKO": false,
     "inmunidadKOStart": 0,
     "ancestral": {
@@ -32842,7 +32426,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "232005878939739@lid",
-    "lastRegen": 154134000000,
+    "lastRegen": 230310000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790296541697,
     "ancestral": {
@@ -32925,7 +32509,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "89074064994409@lid",
-    "lastRegen": 146412000000
+    "lastRegen": 222588000000
   },
   "239797201293342@lid": {
     "nivel": 3,
@@ -32977,7 +32561,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "239797201293342@lid",
-    "lastRegen": 142984800000,
+    "lastRegen": 219160800000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790296263687
   },
@@ -33031,7 +32615,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "22648218214634@lid",
-    "lastRegen": 142981200000,
+    "lastRegen": 219157200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790296281417
   },
@@ -33085,7 +32669,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "114410077057123@lid",
-    "lastRegen": 142981200000,
+    "lastRegen": 219157200000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1789933778960
   },
@@ -33139,7 +32723,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "45557187891337@lid",
-    "lastRegen": 137120400000,
+    "lastRegen": 213296400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790031473925
   },
@@ -33193,7 +32777,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "135266404663438@lid",
-    "lastRegen": 134154000000,
+    "lastRegen": 210330000000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790080986054
   },
@@ -33247,7 +32831,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "267761917948153@lid",
-    "lastRegen": 134150400000,
+    "lastRegen": 210326400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790259444674
   },
@@ -33301,7 +32885,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "194626510131223@lid",
-    "lastRegen": 134150400000,
+    "lastRegen": 210326400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790081015732
   },
@@ -33355,7 +32939,7 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "168590418415783@lid",
-    "lastRegen": 134150400000,
+    "lastRegen": 210326400000,
     "inmunidadKO": true,
     "inmunidadKOStart": 1790089452139
   },
@@ -33425,6 +33009,127 @@
     "misionesCompletadas": [],
     "profecion": null,
     "lid": "79285750603905@lid",
-    "lastRegen": 105714000000
+    "lastRegen": 181890000000
+  },
+  "119263473987585@lid": {
+    "nivel": 5,
+    "xp": 186,
+    "hp": 180,
+    "hpMax": 180,
+    "mana": 140,
+    "manamax": 140,
+    "monedas": 7717,
+    "arma": null,
+    "armadura": null,
+    "itemBoxEquipado": null,
+    "inventario": [
+      {
+        "code": "Z10",
+        "nombre": "Hacha de Mano de Acero",
+        "dano": 28,
+        "precio": 4500,
+        "uid": "mxn4tal3803"
+      },
+      {
+        "code": "L19",
+        "nombre": "Casco del Olimpo",
+        "defensa": 495,
+        "precio": 100000,
+        "uid": "mxmwj32a876"
+      }
+    ],
+    "lastClanExit": 0,
+    "academia": {
+      "especialidades": {
+        "fuerza": 0,
+        "agilidad": 0,
+        "defensa": 0,
+        "magia": 0,
+        "curacion": 0,
+        "controlEspada": 0,
+        "manaMax": 0
+      },
+      "entrenosHoy": {}
+    },
+    "mascotas": [],
+    "mascotaEquipada": null,
+    "golem": null,
+    "hasHouse": false,
+    "enCasa": false,
+    "homeChest": [],
+    "fuerzaBonus": 0,
+    "agilidadBonus": 0,
+    "defensaBonus": 0,
+    "magiaBonus": 0,
+    "curacionBonus": 0,
+    "precisionBonus": 0,
+    "lastDaily": 0,
+    "lastWork": 0,
+    "lastHunt": 0,
+    "lastMine": 0,
+    "lastFish": 0,
+    "lastDungeon": 0,
+    "lastGuildMission": 0,
+    "nick": "",
+    "gremio": null,
+    "misionesActivas": [],
+    "misionesCompletadas": [],
+    "profecion": null,
+    "lid": "119263473987585@lid",
+    "lastRegen": 18334800000
+  },
+  "6571853643907@lid": {
+    "nivel": 2,
+    "xp": 0,
+    "hp": 120,
+    "hpMax": 120,
+    "mana": 110,
+    "manamax": 110,
+    "monedas": 100,
+    "arma": null,
+    "armadura": null,
+    "itemBoxEquipado": null,
+    "inventario": [],
+    "lastClanExit": 0,
+    "academia": {
+      "especialidades": {
+        "fuerza": 0,
+        "agilidad": 0,
+        "defensa": 0,
+        "magia": 0,
+        "curacion": 0,
+        "controlEspada": 0,
+        "manaMax": 0
+      },
+      "entrenosHoy": {}
+    },
+    "mascotas": [],
+    "mascotaEquipada": null,
+    "golem": null,
+    "hasHouse": false,
+    "enCasa": false,
+    "homeChest": [],
+    "fuerzaBonus": 0,
+    "agilidadBonus": 0,
+    "defensaBonus": 0,
+    "magiaBonus": 0,
+    "curacionBonus": 0,
+    "precisionBonus": 0,
+    "lastDaily": 0,
+    "lastWork": 0,
+    "lastHunt": 0,
+    "lastMine": 0,
+    "lastFish": 0,
+    "lastDungeon": 0,
+    "lastGuildMission": 0,
+    "nick": "",
+    "gremio": null,
+    "misionesActivas": [],
+    "misionesCompletadas": [],
+    "profecion": null,
+    "lid": "6571853643907@lid",
+    "lastRegen": 16484400000,
+    "inmunidadKO": true,
+    "inmunidadKOStart": 1797275111599
   }
 }

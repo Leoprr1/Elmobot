@@ -1,6 +1,6 @@
 /**
  * Servicios de procesamiento de media con ffmpeg + sharp.
- * Versión optimizada y estable para stickers (imagen + video).
+ * Versión optimizada y estable para stickers (imagen + video + extracción de audio).
  */
 
 const fs = require("node:fs");
@@ -131,25 +131,22 @@ class FfmpegService {
     if (!outputPath) outputPath = await this._createTempFilePath("mp4");
 
     try {
-      // 1. Sharp genera el GIF temporal sin metadata de WhatsApp
       await sharp(inputPath, { animated: true })
         .gif({ loop: 0 })
         .toFile(tempGifPath);
 
-      // 2. FFmpeg convierte el GIF a MP4 usando la estructura compatible con WhatsApp
       const options = [
         "-c:v libx264",
         "-pix_fmt yuv420p",
-        "-vf scale=trunc(iw/2)*2:trunc(ih/2)*2", // Dimensiones pares requeridas por H.264
+        "-vf scale=trunc(iw/2)*2:trunc(ih/2)*2",
         "-movflags +faststart",
       ];
 
       const result = await this._runFfmpeg(tempGifPath, outputPath, options);
-      this.cleanup(tempGifPath);
+      await this.cleanup(tempGifPath);
       return result;
-
     } catch (err) {
-      this.cleanup(tempGifPath);
+      await this.cleanup(tempGifPath);
       throw err;
     }
   }
@@ -192,22 +189,79 @@ class FfmpegService {
         "-qscale 90",
       ];
       return this._runFfmpeg(inputPath, outputPath, options);
-    } else {
-      const options = [
-        "-vcodec libwebp",
-        `-vf ${scaleFilter},fps=12`,
-        "-pix_fmt yuva420p",
-        "-loop 0",
-        "-an",
-        "-t 8",
-        "-preset picture",
-        "-lossless 0",
-        "-compression_level 6",
-        "-qscale 60",
-        "-metadata title=",
-        "-metadata author=",
-      ];
-      return this._runFfmpeg(inputPath, outputPath, options);
+    }
+
+    const options = [
+      "-vcodec libwebp",
+      `-vf ${scaleFilter},fps=12`,
+      "-pix_fmt yuva420p",
+      "-loop 0",
+      "-an",
+      "-t 8",
+      "-preset picture",
+      "-lossless 0",
+      "-compression_level 6",
+      "-qscale 60",
+      "-metadata title=",
+      "-metadata author=",
+    ];
+    return this._runFfmpeg(inputPath, outputPath, options);
+  }
+
+  // -------------------
+  // DETECTAR SI EL MEDIA TIENE PISTA DE AUDIO
+  // -------------------
+  async hasAudioStream(inputPath) {
+    return new Promise((resolve) => {
+      exec(
+        `"${ffmpegPath}" -i "${inputPath}" 2>&1`,
+        { windowsHide: true, creationFlags: 0x08000000 },
+        (err, stdout, stderr) => {
+          const output = stderr || stdout || "";
+          resolve(/Audio:\s/i.test(output));
+        }
+      );
+    });
+  }
+
+  // -------------------
+  // EXTRAER AUDIO A OGG OPUS (MON0 48kHz, <=10s)
+  // -------------------
+  async extractAudioToOggOpus(inputPath, outputPath = null, maxSeconds = 10) {
+    if (!outputPath) outputPath = await this._createTempFilePath("ogg");
+
+    const hasAudio = await this.hasAudioStream(inputPath);
+    if (!hasAudio) return null;
+
+    const options = [
+      "-vn",
+      "-t",
+      String(maxSeconds),
+      "-c:a",
+      "libopus",
+      "-ar",
+      "48000",
+      "-ac",
+      "1",
+      "-b:a",
+      "64k",
+    ];
+
+    try {
+      await this._runFfmpeg(inputPath, outputPath, options);
+      if (!fs.existsSync(outputPath)) return null;
+
+      const stat = fs.statSync(outputPath);
+      // Límite conservador para evitar rechazos de tamaño en media adjunta
+      if (stat.size === 0 || stat.size > 1024 * 1024) {
+        await this.cleanup(outputPath);
+        return null;
+      }
+
+      return outputPath;
+    } catch {
+      await this.cleanup(outputPath);
+      return null;
     }
   }
 
@@ -259,8 +313,6 @@ class FfmpegService {
 }
 
 module.exports = new FfmpegService();
-
-
 
 
 

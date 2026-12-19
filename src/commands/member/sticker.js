@@ -1,14 +1,106 @@
 /**
- * Comando sticker next-gen: detecta imagen/GIF/Video y crea sticker WebP automáticamente
+ * Comando sticker next-gen: detecta imagen/GIF/Video y crea sticker WebP automáticamente.
+ * Mantiene el envío normal intacto, habilita sonido opcional vía STICKER_SOUND_MODE=experimental
+ * y limpia tanto los temporales de la ejecución como residuales antiguos.
  *
  * @author MRX + Dev Gui
  */
 const fs = require("node:fs");
+const path = require("node:path");
 const { getRandomName } = require(`${BASE_DIR}/utils`);
 const { addStickerMetadata } = require(`${BASE_DIR}/services/sticker`);
 const { InvalidParameterError } = require(`${BASE_DIR}/errors`);
-const { PREFIX, BOT_NAME, BOT_EMOJI } = require(`${BASE_DIR}/config`);
+const { PREFIX, BOT_NAME, BOT_EMOJI, TEMP_DIR } = require(`${BASE_DIR}/config`);
 const Ffmpeg = require(`${BASE_DIR}/services/ffmpeg`);
+
+// "off": envía sticker estándar sin tocar compatibilidad.
+// "experimental" (por defecto aquí): intenta adjuntar audio OGG Opus extraído de videos con sonido.
+const STICKER_SOUND_MODE = process.env.STICKER_SOUND_MODE || "experimental";
+const STALE_TEMP_MAX_AGE_MS = 5 * 60 * 1000; // 5 minutos para no pisar procesos activos
+const CLEANABLE_EXTENSIONS = new Set([".webp", ".ogg", ".mp4", ".gif", ".png", ".jpg", ".jpeg", ".tmp"]);
+
+function canSendSoundStickerToJid(remoteJid) {
+  if (!remoteJid || typeof remoteJid !== "string") return false;
+  if (remoteJid === "status@broadcast") return false;
+  if (remoteJid.endsWith("@newsletter")) return false;
+  if (remoteJid.endsWith("@bot")) return false;
+  return true;
+}
+
+async function cleanupStaleTempFiles(referencePaths = [], maxAgeMs = STALE_TEMP_MAX_AGE_MS) {
+  const dirsToScan = new Set();
+
+  if (TEMP_DIR && fs.existsSync(TEMP_DIR)) {
+    dirsToScan.add(path.resolve(TEMP_DIR));
+  }
+
+  for (const filePath of referencePaths) {
+    if (filePath) {
+      dirsToScan.add(path.dirname(path.resolve(filePath)));
+    }
+  }
+
+  const now = Date.now();
+
+  for (const dir of dirsToScan) {
+    try {
+      const entries = await fs.promises.readdir(dir, { withFileTypes: true });
+      for (const entry of entries) {
+        if (!entry.isFile()) continue;
+        const ext = path.extname(entry.name).toLowerCase();
+        if (!CLEANABLE_EXTENSIONS.has(ext)) continue;
+
+        const fullPath = path.join(dir, entry.name);
+        try {
+          const stat = await fs.promises.stat(fullPath);
+          if (now - stat.mtimeMs >= maxAgeMs) {
+            await Ffmpeg.cleanup(fullPath);
+          }
+        } catch {}
+      }
+    } catch {}
+  }
+}
+
+async function cleanupAllTempFiles(paths, { sweepStale = false } = {}) {
+  for (const filePath of paths) {
+    if (filePath) {
+      await Ffmpeg.cleanup(filePath);
+    }
+  }
+
+  if (sweepStale) {
+    await cleanupStaleTempFiles(paths);
+  }
+}
+
+async function sendStickerWithOptionalAudio(socket, remoteJid, stickerPath, audioPath) {
+  const stickerBuffer = fs.readFileSync(stickerPath);
+
+  if (
+    STICKER_SOUND_MODE === "experimental" &&
+    audioPath &&
+    fs.existsSync(audioPath) &&
+    canSendSoundStickerToJid(remoteJid)
+  ) {
+    try {
+      await socket.sendMessage(remoteJid, {
+        sticker: stickerBuffer,
+        sound: { url: audioPath },
+      });
+      return;
+    } catch (soundErr) {
+      console.warn(
+        "[STICKER] Falló envío con sound, usando sticker estándar:",
+        soundErr?.message || soundErr
+      );
+    }
+  }
+
+  await socket.sendMessage(remoteJid, {
+    sticker: stickerBuffer,
+  });
+}
 
 module.exports = {
   name: "sticker",
@@ -24,8 +116,8 @@ module.exports = {
     sendErrorReply,
     sendWaitReact,
     sendSuccessReact,
-    remoteJid, // 👈 Inyectamos el JID del chat
-    socket, // 👈 O client / conn según cómo reciba el socket tu framework
+    remoteJid,
+    socket,
     userJid,
   }) => {
     if (!isImage && !isVideo) {
@@ -48,6 +140,8 @@ module.exports = {
 
     const outputPath = getRandomName("webp");
     let inputPath = null;
+    let stickerPath = null;
+    let audioPath = null;
 
     try {
       // -------------------
@@ -63,7 +157,7 @@ module.exports = {
       if (isVideo) {
         const duration = await Ffmpeg.getDuration(inputPath);
         if (duration > 10) {
-          await Ffmpeg.cleanup(inputPath);
+          await cleanupAllTempFiles([inputPath, outputPath], { sweepStale: true });
           return sendErrorReply(
             `¡El video/GIF tiene más de 10 segundos! Envía uno más corto.`
           );
@@ -75,13 +169,21 @@ module.exports = {
       // -------------------
       await Ffmpeg.convertToSticker(inputPath, outputPath, isImage);
 
-      if (!fs.existsSync(outputPath))
+      if (!fs.existsSync(outputPath)) {
         throw new Error("FFmpeg no creó el archivo de salida");
+      }
+
+      // -------------------
+      // EXTRACCIÓN OPCIONAL DE AUDIO (SOLO VIDEO EN MODO EXPERIMENTAL)
+      // -------------------
+      if (isVideo && STICKER_SOUND_MODE === "experimental") {
+        audioPath = await Ffmpeg.extractAudioToOggOpus(inputPath, null, 10);
+      }
 
       // -------------------
       // AGREGAR METADATOS
       // -------------------
-      const stickerPath = await addStickerMetadata(
+      stickerPath = await addStickerMetadata(
         await fs.promises.readFile(outputPath),
         metadata
       );
@@ -91,21 +193,21 @@ module.exports = {
       // -------------------
       // ENVIAR STICKER SIN CITA / SIN CONTORNO
       // -------------------
-      await socket.sendMessage(remoteJid, {
-        sticker: fs.readFileSync(stickerPath),
-      });
+      await sendStickerWithOptionalAudio(socket, remoteJid, stickerPath, audioPath);
 
       // -------------------
-      // LIMPIEZA
+      // LIMPIEZA (ACTUALES + RESIDUALES ANTIGUOS)
       // -------------------
-      await Ffmpeg.cleanup(inputPath);
-      await Ffmpeg.cleanup(outputPath);
-      await Ffmpeg.cleanup(stickerPath);
-
+      await cleanupAllTempFiles(
+        [inputPath, outputPath, stickerPath, audioPath],
+        { sweepStale: true }
+      );
     } catch (err) {
       console.error("Error detallado en sticker:", err);
-      if (inputPath) await Ffmpeg.cleanup(inputPath);
-      if (fs.existsSync(outputPath)) await Ffmpeg.cleanup(outputPath);
+      await cleanupAllTempFiles(
+        [inputPath, outputPath, stickerPath, audioPath],
+        { sweepStale: true }
+      );
       return sendErrorReply(`❌ Error al procesar el sticker: ${err.message}`);
     }
   },
