@@ -19,6 +19,9 @@ const { getRandomNumber } = require("../utils");
 const { errorLog } = require("../utils/logger");
 const { TEMP_DIR } = require("../config");
 
+// Margen seguro por debajo de ~1 MB (en #2932 se reportan fallos cerca de 983 KB)
+const MAX_SOUND_STICKER_BYTES = 920 * 1024;
+
 class FfmpegService {
   constructor() {
     this.tempDir = TEMP_DIR;
@@ -225,7 +228,7 @@ class FfmpegService {
   }
 
   // -------------------
-  // EXTRAER AUDIO A OGG OPUS (MON0 48kHz, <=10s)
+  // EXTRAER AUDIO A OGG OPUS LIMPIO (MONO 48kHz, <=10s)
   // -------------------
   async extractAudioToOggOpus(inputPath, outputPath = null, maxSeconds = 10) {
     if (!outputPath) outputPath = await this._createTempFilePath("ogg");
@@ -233,36 +236,53 @@ class FfmpegService {
     const hasAudio = await this.hasAudioStream(inputPath);
     if (!hasAudio) return null;
 
-    const options = [
-      "-vn",
-      "-t",
-      String(maxSeconds),
-      "-c:a",
-      "libopus",
-      "-ar",
-      "48000",
-      "-ac",
-      "1",
-      "-b:a",
-      "64k",
-    ];
+    const bitrates = ["64k", "48k"];
 
-    try {
-      await this._runFfmpeg(inputPath, outputPath, options);
-      if (!fs.existsSync(outputPath)) return null;
+    for (const bitrate of bitrates) {
+      const options = [
+        "-vn",
+        "-map",
+        "0:a:0?",
+        "-fflags",
+        "+genpts",
+        "-avoid_negative_ts",
+        "make_zero",
+        "-map_metadata",
+        "-1",
+        "-t",
+        String(maxSeconds),
+        "-c:a",
+        "libopus",
+        "-application",
+        "audio",
+        "-ar",
+        "48000",
+        "-ac",
+        "1",
+        "-b:a",
+        bitrate,
+      ];
 
-      const stat = fs.statSync(outputPath);
-      // Límite conservador para evitar rechazos de tamaño en media adjunta
-      if (stat.size === 0 || stat.size > 1024 * 1024) {
+      try {
+        await this._runFfmpeg(inputPath, outputPath, options);
+        if (!fs.existsSync(outputPath)) continue;
+
+        const stat = fs.statSync(outputPath);
+        if (stat.size === 0) {
+          await this.cleanup(outputPath);
+          continue;
+        }
+
+        if (stat.size <= MAX_SOUND_STICKER_BYTES) {
+          return outputPath;
+        }
+      } catch {
         await this.cleanup(outputPath);
-        return null;
       }
-
-      return outputPath;
-    } catch {
-      await this.cleanup(outputPath);
-      return null;
     }
+
+    await this.cleanup(outputPath);
+    return null;
   }
 
   // -------------------
@@ -296,7 +316,21 @@ class FfmpegService {
   async convertToOggOpus(inputPath, outputPath = null) {
     if (!outputPath) outputPath = await this._createTempFilePath("ogg");
 
-    const options = ["-vn", "-c:a libopus", "-ar 48000", "-ac 1", "-b:a 64k"];
+    const options = [
+      "-vn",
+      "-map",
+      "0:a:0?",
+      "-avoid_negative_ts",
+      "make_zero",
+      "-c:a",
+      "libopus",
+      "-ar",
+      "48000",
+      "-ac",
+      "1",
+      "-b:a",
+      "64k",
+    ];
     return this._runFfmpeg(inputPath, outputPath, options);
   }
 
@@ -313,6 +347,4 @@ class FfmpegService {
 }
 
 module.exports = new FfmpegService();
-
-
 

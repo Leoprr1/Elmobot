@@ -1,7 +1,7 @@
 /**
  * Comando sticker next-gen: detecta imagen/GIF/Video y crea sticker WebP automáticamente.
  * Mantiene el envío normal intacto, habilita sonido opcional vía STICKER_SOUND_MODE=experimental
- * y limpia tanto los temporales de la ejecución como residuales antiguos.
+ * usando `sound: { url }` con fallback limpio al sticker estándar y limpieza de temporales.
  *
  * @author MRX + Dev Gui
  */
@@ -17,7 +17,16 @@ const Ffmpeg = require(`${BASE_DIR}/services/ffmpeg`);
 // "experimental" (por defecto aquí): intenta adjuntar audio OGG Opus extraído de videos con sonido.
 const STICKER_SOUND_MODE = process.env.STICKER_SOUND_MODE || "experimental";
 const STALE_TEMP_MAX_AGE_MS = 5 * 60 * 1000; // 5 minutos para no pisar procesos activos
-const CLEANABLE_EXTENSIONS = new Set([".webp", ".ogg", ".mp4", ".gif", ".png", ".jpg", ".jpeg", ".tmp"]);
+const CLEANABLE_EXTENSIONS = new Set([
+  ".webp",
+  ".ogg",
+  ".mp4",
+  ".gif",
+  ".png",
+  ".jpg",
+  ".jpeg",
+  ".tmp",
+]);
 
 function canSendSoundStickerToJid(remoteJid) {
   if (!remoteJid || typeof remoteJid !== "string") return false;
@@ -27,7 +36,10 @@ function canSendSoundStickerToJid(remoteJid) {
   return true;
 }
 
-async function cleanupStaleTempFiles(referencePaths = [], maxAgeMs = STALE_TEMP_MAX_AGE_MS) {
+async function cleanupStaleTempFiles(
+  referencePaths = [],
+  maxAgeMs = STALE_TEMP_MAX_AGE_MS
+) {
   const dirsToScan = new Set();
 
   if (TEMP_DIR && fs.existsSync(TEMP_DIR)) {
@@ -74,7 +86,12 @@ async function cleanupAllTempFiles(paths, { sweepStale = false } = {}) {
   }
 }
 
-async function sendStickerWithOptionalAudio(socket, remoteJid, stickerPath, audioPath) {
+async function sendStickerWithOptionalAudio(
+  socket,
+  remoteJid,
+  stickerPath,
+  audioPath
+) {
   const stickerBuffer = fs.readFileSync(stickerPath);
 
   if (
@@ -157,7 +174,9 @@ module.exports = {
       if (isVideo) {
         const duration = await Ffmpeg.getDuration(inputPath);
         if (duration > 10) {
-          await cleanupAllTempFiles([inputPath, outputPath], { sweepStale: true });
+          await cleanupAllTempFiles([inputPath, outputPath], {
+            sweepStale: true,
+          });
           return sendErrorReply(
             `¡El video/GIF tiene más de 10 segundos! Envía uno más corto.`
           );
@@ -193,7 +212,12 @@ module.exports = {
       // -------------------
       // ENVIAR STICKER SIN CITA / SIN CONTORNO
       // -------------------
-      await sendStickerWithOptionalAudio(socket, remoteJid, stickerPath, audioPath);
+      await sendStickerWithOptionalAudio(
+        socket,
+        remoteJid,
+        stickerPath,
+        audioPath
+      );
 
       // -------------------
       // LIMPIEZA (ACTUALES + RESIDUALES ANTIGUOS)
@@ -212,5 +236,4 @@ module.exports = {
     }
   },
 };
-
 
