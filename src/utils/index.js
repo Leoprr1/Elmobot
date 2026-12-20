@@ -1,7 +1,8 @@
 /**
  * Funciones diversas.
- *
- * @author Dev Gui
+ */
+/**
+ @author leo
  */
 const { downloadContentFromMessage, delay } = require("../utils/baileys_adapter");
 

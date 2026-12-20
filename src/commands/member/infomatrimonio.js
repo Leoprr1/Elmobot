@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { onlyNumbers } = require(`${BASE_DIR}/utils`);
 const { getMarriage, isMarried } = require(`${BASE_DIR}/utils/marriageDB`);
 

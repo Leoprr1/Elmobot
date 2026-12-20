@@ -2,6 +2,9 @@
 - Inicialización del bot con QR
 - Conexión estable usando Baileys con Watchdog y Reconexión Controlada
  */
+/**
+ @author leo
+ */
 const path = require("node:path");
 const fs = require("node:fs");
 const pino = require("pino");

@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const groupStats = require("../../database/groupStats");
 
 function formatTime(ms) {

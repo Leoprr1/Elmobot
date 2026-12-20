@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { isGroup, onlyNumbers, toUserJid } = require(`${BASE_DIR}/utils`);
 const { errorLog } = require(`${BASE_DIR}/utils/logger`);
 const { PREFIX, ASSETS_DIR } = require(`${BASE_DIR}/config`);

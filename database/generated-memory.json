@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "createdAt": 1797730144343,
+    "createdAt": 1797730800082,
     "source": "incremental-brain"
   },
   "topics": {
@@ -197721,7 +197721,8 @@
         "tag miren esto",
         "elmo cual es el personaje mas god de todo mortal kombat",
         "sub zero o scorpion",
-        "lo ignora"
+        "lo ignora",
+        "asi te la dejo colita con hielo"
       ],
       "wordFrequency": {
         "0": 1815,
@@ -201315,7 +201316,7 @@
         "el": 11755,
         "primer": 70,
         "argentino": 54,
-        "con": 4715,
+        "con": 4716,
         "documentacion": 1,
         "omg": 13,
         "rapido": 143,
@@ -201324,7 +201325,7 @@
         "tenia": 483,
         "fichado": 3,
         "pero": 4141,
-        "la": 12260,
+        "la": 12261,
         "segunda": 33,
         "ya": 3259,
         "estas": 819,
@@ -201414,7 +201415,7 @@
         "daaa": 10,
         "ja": 83,
         "ha": 102,
-        "te": 8977,
+        "te": 8978,
         "presentaste": 17,
         "los": 3846,
         "nuevos": 90,
@@ -201938,7 +201939,7 @@
         "puedo": 614,
         "hablarte": 11,
         "callaste": 2,
-        "asi": 1680,
+        "asi": 1681,
         "pidio": 42,
         "porque": 1295,
         "bonita": 23,
@@ -203328,7 +203329,7 @@
         "bua": 7,
         "sacannnnn": 1,
         "negativo": 6,
-        "dejo": 181,
+        "dejo": 182,
         "entomces": 2,
         "silencialo": 3,
         "xi": 1,
@@ -210267,7 +210268,7 @@
         "tipos": 17,
         "eficaz": 1,
         "dragon": 46,
-        "hielo": 10,
+        "hielo": 11,
         "emmm": 5,
         "planta": 11,
         "esmeralda": 6,
@@ -214423,7 +214424,7 @@
         "calabozo": 2,
         "merlina": 4,
         "cerrando": 4,
-        "colita": 14,
+        "colita": 15,
         "cerramela": 1,
         "jakakakjajajajajajajajaa": 1,
         "obligado": 4,
@@ -252800,7 +252801,7 @@
         "por el": 188,
         "el culo": 178,
         "culo te": 6,
-        "te la": 145,
+        "te la": 146,
         "la inco": 1,
         "inco x3": 1,
         "161787676729345 pvp": 1,
@@ -254314,7 +254315,7 @@
         "como matrix": 1,
         "eres un": 23,
         "un robot": 5,
-        "asi te": 41,
+        "asi te": 42,
         "te decian": 2,
         "decian en": 2,
         "la discoteca": 5,
@@ -256028,7 +256029,7 @@
         "sacannnnn che": 1,
         "yo si": 84,
         "d1 la": 1,
-        "la dejo": 16,
+        "la dejo": 17,
         "dejo adentro": 1,
         "adentro entomces": 1,
         "t pregunte": 14,
@@ -497497,9 +497498,12 @@
         "sub zero": 1,
         "zero o": 1,
         "o scorpion": 1,
-        "lo ignora": 1
+        "lo ignora": 1,
+        "dejo colita": 1,
+        "colita con": 1,
+        "con hielo": 1
       },
-      "totalSentences": 142819
+      "totalSentences": 142820
     },
     "identidad": {
       "keywords": [
@@ -539429,7 +539433,7 @@
       "el": 12245,
       "primer": 71,
       "argentino": 58,
-      "con": 4920,
+      "con": 4921,
       "documentacion": 1,
       "omg": 14,
       "rapido": 148,
@@ -539438,7 +539442,7 @@
       "tenia": 497,
       "fichado": 3,
       "pero": 4227,
-      "la": 12699,
+      "la": 12700,
       "segunda": 34,
       "ya": 3324,
       "estas": 976,
@@ -539530,7 +539534,7 @@
       "daaa": 10,
       "ja": 85,
       "ha": 106,
-      "te": 9307,
+      "te": 9308,
       "presentaste": 17,
       "los": 4048,
       "nuevos": 100,
@@ -540180,7 +540184,7 @@
       "puedo": 631,
       "hablarte": 12,
       "callaste": 2,
-      "asi": 1729,
+      "asi": 1730,
       "pidio": 43,
       "porque": 1338,
       "bonita": 26,
@@ -541571,7 +541575,7 @@
       "bua": 7,
       "sacannnnn": 1,
       "negativo": 6,
-      "dejo": 184,
+      "dejo": 185,
       "entomces": 2,
       "silencialo": 3,
       "xi": 1,
@@ -549285,7 +549289,7 @@
       "tipos": 17,
       "eficaz": 1,
       "dragon": 46,
-      "hielo": 10,
+      "hielo": 11,
       "emmm": 6,
       "planta": 11,
       "esmeralda": 6,
@@ -553648,7 +553652,7 @@
       "calabozo": 2,
       "merlina": 4,
       "cerrando": 4,
-      "colita": 14,
+      "colita": 15,
       "cerramela": 1,
       "jakakakjajajajajajajajaa": 1,
       "obligado": 4,
@@ -592510,6 +592514,6 @@
       "kombat": 1,
       "scorpion": 1
     },
-    "totalSentences": 146499
+    "totalSentences": 146500
   }
 }

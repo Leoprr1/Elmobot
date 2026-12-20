@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { isActiveAntiLinkGroup } = require("../../utils/database");
 
 const { PREFIX } = require(`${BASE_DIR}/config`);

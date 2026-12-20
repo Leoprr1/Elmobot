@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 class AsyncQueue {
   constructor(concurrency = 1) {
     this.queue = [];

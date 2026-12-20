@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const groupStats = require("../../database/groupStats");
 
 const THREE_DAYS_MS = 3 * 24 * 60 * 60 * 1000; // 3 días

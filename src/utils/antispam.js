@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const userData = new Map();
 
 const COOLDOWN_SECONDS = 2;

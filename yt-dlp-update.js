@@ -1,3 +1,7 @@
+//sistema de auto actualizacion para el de descarga de musica
+/**
+ @author leo
+ */
 const { spawn } = require("child_process");
 const path = require("path");
 const fs = require("fs");

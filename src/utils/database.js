@@ -1,8 +1,9 @@
 /**
 Funciones útiles para trabajar con datos.
-
-@author Dev Gui
 */
+/**
+ @author leo
+ */
 const path = require("node:path");
 const fs = require("node:fs");
 const { PREFIX } = require("../config");

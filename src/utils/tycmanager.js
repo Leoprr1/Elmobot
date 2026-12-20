@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { readJSON, writeJSON } = require("./database");
 
 const TYC_FILE = "news-tyc";

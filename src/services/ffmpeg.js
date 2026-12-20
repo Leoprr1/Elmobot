@@ -1,6 +1,6 @@
 /**
  * Servicios de procesamiento de media con ffmpeg + sharp.
- * Versión optimizada y estable para stickers (imagen + video + auto-recorte + reducción de FPS ≤1MB).
+ * Versión optimizada y estable para stickers (imagen + video + auto-recorte + escala a 360p antes de bajar FPS).
  * @author leo
  */
 
@@ -230,7 +230,7 @@ class FfmpegService {
   }
 
   // -------------------
-  // CONVERTIR A STICKER AJUSTADO A <= maxBytes (PRIORIZANDO BAJAR FPS)
+  // CONVERTIR A STICKER AJUSTADO A <= maxBytes (RES 360p PRIMERO, FPS DESPUÉS)
   // -------------------
   async convertToStickerUnderLimit(
     inputPath,
@@ -244,18 +244,20 @@ class FfmpegService {
       ? [
           { size: 512, qscale: 90, compressionLevel: 6 },
           { size: 512, qscale: 72, compressionLevel: 6 },
-          { size: 384, qscale: 60, compressionLevel: 6 },
-          { size: 320, qscale: 45, compressionLevel: 6 },
+          { size: 420, qscale: 60, compressionLevel: 6 },
+          { size: 360, qscale: 50, compressionLevel: 6 },
+          { size: 360, qscale: 35, compressionLevel: 6 },
         ]
       : [
           { size: 512, fps: 12, qscale: 60, maxSeconds: 10, compressionLevel: 6 },
-          { size: 512, fps: 10, qscale: 52, maxSeconds: 10, compressionLevel: 6 },
-          { size: 512, fps: 8, qscale: 45, maxSeconds: 10, compressionLevel: 6 },
-          { size: 448, fps: 6, qscale: 38, maxSeconds: 10, compressionLevel: 6 },
-          { size: 384, fps: 5, qscale: 32, maxSeconds: 10, compressionLevel: 6 },
-          { size: 384, fps: 4, qscale: 25, maxSeconds: 10, compressionLevel: 6 },
-          { size: 320, fps: 3, qscale: 20, maxSeconds: 10, compressionLevel: 6 },
-          { size: 320, fps: 3, qscale: 18, maxSeconds: 7, compressionLevel: 6 },
+          { size: 512, fps: 12, qscale: 48, maxSeconds: 10, compressionLevel: 6 },
+          { size: 420, fps: 12, qscale: 42, maxSeconds: 10, compressionLevel: 6 },
+          { size: 360, fps: 12, qscale: 38, maxSeconds: 10, compressionLevel: 6 },
+          { size: 360, fps: 12, qscale: 28, maxSeconds: 10, compressionLevel: 6 },
+          { size: 360, fps: 10, qscale: 26, maxSeconds: 10, compressionLevel: 6 },
+          { size: 360, fps: 8, qscale: 24, maxSeconds: 10, compressionLevel: 6 },
+          { size: 360, fps: 6, qscale: 20, maxSeconds: 10, compressionLevel: 6 },
+          { size: 360, fps: 4, qscale: 18, maxSeconds: 8, compressionLevel: 6 },
         ];
 
     let lastSize = Infinity;

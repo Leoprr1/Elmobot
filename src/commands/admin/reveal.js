@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const fs = require("node:fs");
 const path = require("node:path");
 const { DEFAULT_PREFIX, TEMP_DIR } = require(`${BASE_DIR}/config`);

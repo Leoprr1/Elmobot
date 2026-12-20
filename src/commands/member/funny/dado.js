@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { getRandomNumber } = require(`${BASE_DIR}/utils`);
 const { PREFIX, ASSETS_DIR } = require(`${BASE_DIR}/config`);
 const { DangerError } = require(`${BASE_DIR}/errors`);

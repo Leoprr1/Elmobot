@@ -1,7 +1,8 @@
 /**
  * Direccionador de comandos con verificación de registro de usuario
- *
- * @author Dev Gui
+ */
+/**
+ @author leo
  */
 
 const { checkAntiSpam } = require("./antiSpam");

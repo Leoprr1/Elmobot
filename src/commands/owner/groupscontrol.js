@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { PREFIX } = require(`${BASE_DIR}/config`);
 const { isBotOwner } = require(`${BASE_DIR}/middlewares`);
 const {

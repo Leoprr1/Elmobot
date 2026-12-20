@@ -1,7 +1,7 @@
 /**
  * Comando sticker next-gen: detecta imagen/GIF/Video, auto-recorta videos largos a 10s,
- * reduce FPS automáticamente si supera 1MB (con metadatos), soporta audio opcional
- * vía STICKER_SOUND_MODE=experimental y limpia temporales actuales y residuales.
+ * baja resolución hasta 360p y calidad antes de reducir FPS para quedar en <=1MB (con metadatos),
+ * soporta audio opcional vía STICKER_SOUND_MODE=experimental y limpia temporales.
  *
  * @author leo
  */
@@ -95,24 +95,25 @@ async function buildMetadataStickerUnderLimit(
   metadata,
   maxBytes = MAX_STICKER_BYTES
 ) {
-  // Prioriza conservar los 10s bajando FPS de forma escalonada antes de recortar duración
+  // Prioriza bajar resolución hasta 360p y calidad conservando 12 FPS; solo baja FPS si sigue > 1 MB
   const fallbackProfiles = isImage
     ? [
         { size: 512, qscale: 90, compressionLevel: 6 },
         { size: 512, qscale: 72, compressionLevel: 6 },
-        { size: 384, qscale: 60, compressionLevel: 6 },
-        { size: 320, qscale: 45, compressionLevel: 6 },
-        { size: 256, qscale: 30, compressionLevel: 6 },
+        { size: 420, qscale: 60, compressionLevel: 6 },
+        { size: 360, qscale: 50, compressionLevel: 6 },
+        { size: 360, qscale: 35, compressionLevel: 6 },
       ]
     : [
         { size: 512, fps: 12, qscale: 60, maxSeconds: 10, compressionLevel: 6 },
-        { size: 512, fps: 10, qscale: 52, maxSeconds: 10, compressionLevel: 6 },
-        { size: 512, fps: 8, qscale: 45, maxSeconds: 10, compressionLevel: 6 },
-        { size: 448, fps: 6, qscale: 38, maxSeconds: 10, compressionLevel: 6 },
-        { size: 384, fps: 5, qscale: 32, maxSeconds: 10, compressionLevel: 6 },
-        { size: 384, fps: 4, qscale: 25, maxSeconds: 10, compressionLevel: 6 },
-        { size: 320, fps: 3, qscale: 20, maxSeconds: 10, compressionLevel: 6 },
-        { size: 320, fps: 3, qscale: 18, maxSeconds: 7, compressionLevel: 6 },
+        { size: 512, fps: 12, qscale: 48, maxSeconds: 10, compressionLevel: 6 },
+        { size: 420, fps: 12, qscale: 42, maxSeconds: 10, compressionLevel: 6 },
+        { size: 360, fps: 12, qscale: 38, maxSeconds: 10, compressionLevel: 6 },
+        { size: 360, fps: 12, qscale: 28, maxSeconds: 10, compressionLevel: 6 },
+        { size: 360, fps: 10, qscale: 26, maxSeconds: 10, compressionLevel: 6 },
+        { size: 360, fps: 8, qscale: 24, maxSeconds: 10, compressionLevel: 6 },
+        { size: 360, fps: 6, qscale: 20, maxSeconds: 10, compressionLevel: 6 },
+        { size: 360, fps: 4, qscale: 18, maxSeconds: 8, compressionLevel: 6 },
       ];
 
   let stickerPath = null;
@@ -189,7 +190,7 @@ async function sendStickerWithOptionalAudio(
 module.exports = {
   name: "sticker",
   description:
-    "Crea stickers de imagen, GIF o video (auto-recorta a 10s, baja FPS y ajusta a ≤1MB)",
+    "Crea stickers de imagen, GIF o video (auto-recorta a 10s, ajusta a 360p y ≤1MB antes de bajar FPS)",
   commands: ["f", "s", "sticker", "fig", "adhesivo", "calcomanía"],
   usage: `${PREFIX}sticker (marca o responde a media)`,
   handle: async ({
@@ -249,7 +250,7 @@ module.exports = {
       }
 
       // -------------------
-      // CONVERTIR + REDUCIR FPS / COMPRIMIR A <= 1 MB (CON METADATOS)
+      // CONVERTIR + AJUSTAR A 360p / <= 1 MB (CON METADATOS)
       // -------------------
       const built = await buildMetadataStickerUnderLimit(
         inputPath,

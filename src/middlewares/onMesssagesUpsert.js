@@ -2,7 +2,9 @@
  * Evento llamado cuando un mensaje
  * es enviado al grupo de WhatsApp
  */
-
+/**
+ @author leo
+ */
 const {
   isAtLeastMinutesInPast,
   GROUP_PARTICIPANT_ADD,

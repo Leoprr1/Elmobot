@@ -1,7 +1,5 @@
 /**
- * Desenvolvido por: Mkg
- * Refatorado por: Dev Gui
- * Adaptado por: Leo
+ @author leo
  */
 
 const { toUserJid } = require(`${BASE_DIR}/utils`);

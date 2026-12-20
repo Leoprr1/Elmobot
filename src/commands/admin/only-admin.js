@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const {
   activateOnlyAdmins,
   deactivateOnlyAdmins,

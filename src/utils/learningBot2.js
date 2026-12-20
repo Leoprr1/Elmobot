@@ -1,4 +1,7 @@
 // 🔥 learningBot2.js (OPTIMIZADO)
+/**
+ @author leo
+ */
 require("./brainbuilder");
 require("../commands/admin/afk");
 const db = require("./database");

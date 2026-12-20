@@ -2,7 +2,9 @@
  * Auto-responder optimizado con cache en RAM (sin recalcular por mensaje)
  * Con priorización por cobertura de palabras, coincidencia de contexto y Cooldown Anti-Spam.
  */
-
+/**
+ @author leo
+ */
 const path = require("node:path");
 const fs = require("node:fs");
 const stringSimilarity = require("string-similarity");

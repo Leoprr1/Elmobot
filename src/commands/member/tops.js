@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 module.exports = {
   name: "tops",
   commands: ["top"],

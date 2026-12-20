@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const fs = require("node:fs");
 const { PREFIX } = require(`${BASE_DIR}/config`);
 const { InvalidParameterError, DangerError } = require(`${BASE_DIR}/errors`);

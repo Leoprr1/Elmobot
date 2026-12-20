@@ -1,7 +1,8 @@
 /**
  * Menú del bot
- *
- * @author Dev Gui
+ */
+/**
+ @author leo
  */
 const { getDB } = require("./utils/jsoncache");
 const { readMore } = require("./utils");

@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const groupStats = require("../../database/groupStats");
 const { BOT_NUMBER } = require("../../config");
 const { onlyNumbers } = require("../../utils");

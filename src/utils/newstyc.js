@@ -3,6 +3,9 @@
  * Instancia persistente + Verificación de sesión inteligente.
  * Sincronización automática con global.socketGlobal ante reconexiones.
  */
+/**
+ @author leo
+ */
 
 const puppeteer = require("puppeteer");
 const fs = require("fs");

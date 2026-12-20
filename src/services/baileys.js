@@ -1,8 +1,9 @@
 /**
  * Funciones reutilizables
  * de la biblioteca Baileys (comunicación con WhatsApp).
- *
- * @author Dev Gui
+ */
+/**
+ @author leo
  */
 const { getBuffer, getRandomName } = require("../utils");
 const fs = require("node:fs");

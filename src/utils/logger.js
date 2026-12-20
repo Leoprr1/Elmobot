@@ -1,7 +1,8 @@
 /**
  * Logs
- *
- * @author Dev Gui
+ */
+/**
+ @author leo
  */
 const { version } = require("../../package.json");
 

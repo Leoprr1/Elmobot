@@ -1,8 +1,9 @@
 /**
  * Evento llamado cuando un usuario
  * entra o sale de un grupo de WhatsApp.
- *
- * @author Dev Gui
+ */
+/**
+ @author leo
  */
 const fs = require("node:fs");
 const { getProfileImageData } = require("../services/baileys");

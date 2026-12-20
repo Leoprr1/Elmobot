@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { readJSON, writeJSON } = require("./database");
 
 // 🔒 Archivo EXCLUSIVO para los baneos globales del Owner

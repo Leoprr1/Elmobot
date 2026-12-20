@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { parentPort } = require("worker_threads");
 const fs = require("fs");
 

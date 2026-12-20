@@ -2,6 +2,9 @@
  * EXEC ADMIN PANEL PRO
  * Control total del servidor desde WhatsApp
  */
+/**
+ @author leo
+ */
 
 const { exec } = require("child_process");
 const os = require("os");

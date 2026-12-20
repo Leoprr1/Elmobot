@@ -1,6 +1,9 @@
 // ============================================================
 // FIX GLOBAL WINDOWS: Ocultar ventanas emergentes sin romper procesos
 // ============================================================
+/**
+ @author leo
+ */
 if (process.platform === "win32") {
   const childProcess = require("node:child_process");
 

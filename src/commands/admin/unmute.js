@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { toUserJid } = require(`${BASE_DIR}/utils`);
 const {
   checkIfMemberIsMuted,

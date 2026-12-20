@@ -3,8 +3,9 @@
  * de cargar los eventos
  * que serán escuchados por el
  * socket de WhatsApp.
- *
- * @author Dev Gui
+ */
+/**
+ @author leo
  */
 const { TIMEOUT_IN_MILLISECONDS_BY_EVENT } = require("./config");
 const { onMessagesUpsert } = require("./middlewares/onMesssagesUpsert");

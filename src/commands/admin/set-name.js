@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { errorLog } = require(`${BASE_DIR}/utils/logger`);
 const { PREFIX } = require(`${BASE_DIR}/config`);
 const { InvalidParameterError } = require(`${BASE_DIR}/errors`);

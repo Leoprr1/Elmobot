@@ -1,7 +1,8 @@
 /**
  * Servicios para procesar stickers en ffmpeg.
- *
- * @author MRX
+ */
+/**
+ @author leo
  */
 const { TEMP_DIR } = require("../config");
 const path = require("node:path");

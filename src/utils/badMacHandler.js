@@ -4,8 +4,9 @@
  *
  * Este módulo proporciona funciones para detectar, contar
  * y manejar de forma elegante estos errores.
- *
- * @author Dev Gui
+ */
+/**
+ @author leo
  */
 const { errorLog, warningLog, infoLog } = require("./logger");
 const path = require("node:path");

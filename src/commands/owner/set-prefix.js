@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { setPrefix } = require(`${BASE_DIR}/utils/database`);
 
 const { PREFIX } = require(`${BASE_DIR}/config`);

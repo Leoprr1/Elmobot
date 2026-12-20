@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { PREFIX } = require(`${BASE_DIR}/config`);
 const { InvalidParameterError, WarningError, DangerError } = require(`${BASE_DIR}/errors`);
 const { readJSON, writeJSON } = require(`${BASE_DIR}/utils/database`);

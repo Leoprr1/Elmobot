@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 console.log("✅ Sistema RPG cargado correctamente");
 const { PREFIX } = require(`${BASE_DIR}/config`);
 const { onlyNumbers } = require(`${BASE_DIR}/utils`);

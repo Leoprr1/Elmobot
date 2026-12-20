@@ -3,6 +3,9 @@
  * + Sintesis optimizada por oraciones aprendidas y bigramas estrictos
  * + Lectura de 'generated-memory' de brainbuilder
  */
+/**
+ @author leo
+ */
 
 const fs = require("fs");
 const { getDB } = require("./jsoncache");

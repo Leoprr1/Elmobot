@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const {
   updateIsActiveGroupRestriction,
 } = require(`${BASE_DIR}/utils/database`);

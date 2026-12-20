@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 module.exports = {
   name: "formar-pareja",
   commands: ["formar-pareja", "parejas"],

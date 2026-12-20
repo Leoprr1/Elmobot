@@ -1,10 +1,8 @@
 /**
  * Funciones comunes de uso general
- * del bot. No hay
- * necesidad de modificar
- * este archivo.
- *
- * @author Dev Gui
+ * del bot./
+/**
+ @author leo
  */
 const { BOT_EMOJI, TIMEOUT_IN_MILLISECONDS_BY_EVENT } = require("../config");
 const {

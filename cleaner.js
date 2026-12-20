@@ -1,5 +1,7 @@
 // cleaner.js - Ultra Optimización de RAM + Limpieza Profunda de Sesión y Módulos
-
+/**
+ @author leo
+ */
 const fs = require("fs");
 const path = require("path");
 const v8 = require("v8");

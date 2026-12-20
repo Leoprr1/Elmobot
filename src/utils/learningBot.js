@@ -1,4 +1,7 @@
 // 🔥 learningBot.js (OPTIMIZADO - INCREMENTAL REAL)
+/**
+ @author leo
+ */
 require("./brainbuilder");
 const db = require("./database");
 const stringSimilarity = require("string-similarity");

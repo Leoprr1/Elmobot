@@ -1,3 +1,6 @@
+/**
+ @author leo
+ */
 const { PREFIX } = require(`${BASE_DIR}/config`);
 const { InvalidParameterError, WarningError } = require(`${BASE_DIR}/errors`);
 const yts = require("yt-search");
