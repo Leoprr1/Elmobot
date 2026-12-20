@@ -1,9 +1,9 @@
 /**
- * Comando sticker next-gen: detecta imagen/GIF/Video y crea sticker WebP automáticamente.
- * Mantiene el envío normal intacto, habilita sonido opcional vía STICKER_SOUND_MODE=experimental
- * usando `sound: { url }` con fallback limpio al sticker estándar y limpieza de temporales.
+ * Comando sticker next-gen: detecta imagen/GIF/Video, auto-recorta videos largos a 10s,
+ * reduce FPS automáticamente si supera 1MB (con metadatos), soporta audio opcional
+ * vía STICKER_SOUND_MODE=experimental y limpia temporales actuales y residuales.
  *
- * @author MRX + Dev Gui
+ * @author leo
  */
 const fs = require("node:fs");
 const path = require("node:path");
@@ -16,6 +16,8 @@ const Ffmpeg = require(`${BASE_DIR}/services/ffmpeg`);
 // "off": envía sticker estándar sin tocar compatibilidad.
 // "experimental" (por defecto aquí): intenta adjuntar audio OGG Opus extraído de videos con sonido.
 const STICKER_SOUND_MODE = process.env.STICKER_SOUND_MODE || "experimental";
+const MAX_STICKER_BYTES = 1024 * 1024; // 1 MB máximo para evitar fallos de reproducción
+const MAX_VIDEO_SECONDS = 10;
 const STALE_TEMP_MAX_AGE_MS = 5 * 60 * 1000; // 5 minutos para no pisar procesos activos
 const CLEANABLE_EXTENSIONS = new Set([
   ".webp",
@@ -86,6 +88,71 @@ async function cleanupAllTempFiles(paths, { sweepStale = false } = {}) {
   }
 }
 
+async function buildMetadataStickerUnderLimit(
+  inputPath,
+  outputPath,
+  isImage,
+  metadata,
+  maxBytes = MAX_STICKER_BYTES
+) {
+  // Prioriza conservar los 10s bajando FPS de forma escalonada antes de recortar duración
+  const fallbackProfiles = isImage
+    ? [
+        { size: 512, qscale: 90, compressionLevel: 6 },
+        { size: 512, qscale: 72, compressionLevel: 6 },
+        { size: 384, qscale: 60, compressionLevel: 6 },
+        { size: 320, qscale: 45, compressionLevel: 6 },
+        { size: 256, qscale: 30, compressionLevel: 6 },
+      ]
+    : [
+        { size: 512, fps: 12, qscale: 60, maxSeconds: 10, compressionLevel: 6 },
+        { size: 512, fps: 10, qscale: 52, maxSeconds: 10, compressionLevel: 6 },
+        { size: 512, fps: 8, qscale: 45, maxSeconds: 10, compressionLevel: 6 },
+        { size: 448, fps: 6, qscale: 38, maxSeconds: 10, compressionLevel: 6 },
+        { size: 384, fps: 5, qscale: 32, maxSeconds: 10, compressionLevel: 6 },
+        { size: 384, fps: 4, qscale: 25, maxSeconds: 10, compressionLevel: 6 },
+        { size: 320, fps: 3, qscale: 20, maxSeconds: 10, compressionLevel: 6 },
+        { size: 320, fps: 3, qscale: 18, maxSeconds: 7, compressionLevel: 6 },
+      ];
+
+  let stickerPath = null;
+  let lastSize = Infinity;
+
+  for (const profile of fallbackProfiles) {
+    await Ffmpeg.cleanup(outputPath);
+    await Ffmpeg.convertToSticker(inputPath, outputPath, isImage, profile);
+
+    if (!fs.existsSync(outputPath)) {
+      throw new Error("FFmpeg no creó el archivo de salida");
+    }
+
+    const nextStickerPath = await addStickerMetadata(
+      await fs.promises.readFile(outputPath),
+      metadata
+    );
+
+    if (stickerPath && stickerPath !== nextStickerPath) {
+      await Ffmpeg.cleanup(stickerPath);
+    }
+    stickerPath = nextStickerPath;
+
+    const size = fs.existsSync(stickerPath)
+      ? fs.statSync(stickerPath).size
+      : Infinity;
+    lastSize = size;
+
+    if (size <= maxBytes) {
+      return { stickerPath, size, profile };
+    }
+  }
+
+  return {
+    stickerPath,
+    size: lastSize,
+    profile: fallbackProfiles[fallbackProfiles.length - 1],
+  };
+}
+
 async function sendStickerWithOptionalAudio(
   socket,
   remoteJid,
@@ -121,7 +188,8 @@ async function sendStickerWithOptionalAudio(
 
 module.exports = {
   name: "sticker",
-  description: "Crea stickers de cualquier imagen, GIF o video ≤10s automáticamente",
+  description:
+    "Crea stickers de imagen, GIF o video (auto-recorta a 10s, baja FPS y ajusta a ≤1MB)",
   commands: ["f", "s", "sticker", "fig", "adhesivo", "calcomanía"],
   usage: `${PREFIX}sticker (marca o responde a media)`,
   handle: async ({
@@ -169,43 +237,45 @@ module.exports = {
         : await downloadVideo(webMessage, getRandomName());
 
       // -------------------
-      // VERIFICAR DURACIÓN PARA VIDEO/GIF
+      // AUTO-RECORTE A 10s (SIN RECHAZAR VIDEOS LARGOS)
       // -------------------
       if (isVideo) {
         const duration = await Ffmpeg.getDuration(inputPath);
-        if (duration > 10) {
-          await cleanupAllTempFiles([inputPath, outputPath], {
-            sweepStale: true,
-          });
-          return sendErrorReply(
-            `¡El video/GIF tiene más de 10 segundos! Envía uno más corto.`
+        if (duration > MAX_VIDEO_SECONDS) {
+          console.log(
+            `[STICKER] Video de ${duration.toFixed(1)}s auto-recortado a ${MAX_VIDEO_SECONDS}s`
           );
         }
       }
 
       // -------------------
-      // CONVERTIR A STICKER WEBP
+      // CONVERTIR + REDUCIR FPS / COMPRIMIR A <= 1 MB (CON METADATOS)
       // -------------------
-      await Ffmpeg.convertToSticker(inputPath, outputPath, isImage);
+      const built = await buildMetadataStickerUnderLimit(
+        inputPath,
+        outputPath,
+        isImage,
+        metadata,
+        MAX_STICKER_BYTES
+      );
+      stickerPath = built.stickerPath;
 
-      if (!fs.existsSync(outputPath)) {
-        throw new Error("FFmpeg no creó el archivo de salida");
+      if (isVideo && built.profile?.fps) {
+        console.log(
+          `[STICKER] WebP final: ${(built.size / 1024).toFixed(1)} KB @ ${built.profile.fps} fps (${built.profile.size}px)`
+        );
       }
 
       // -------------------
       // EXTRACCIÓN OPCIONAL DE AUDIO (SOLO VIDEO EN MODO EXPERIMENTAL)
       // -------------------
       if (isVideo && STICKER_SOUND_MODE === "experimental") {
-        audioPath = await Ffmpeg.extractAudioToOggOpus(inputPath, null, 10);
+        audioPath = await Ffmpeg.extractAudioToOggOpus(
+          inputPath,
+          null,
+          MAX_VIDEO_SECONDS
+        );
       }
-
-      // -------------------
-      // AGREGAR METADATOS
-      // -------------------
-      stickerPath = await addStickerMetadata(
-        await fs.promises.readFile(outputPath),
-        metadata
-      );
 
       await sendSuccessReact();
 

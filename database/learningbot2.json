@@ -231041,5 +231041,9 @@
   "ke",
   "sub zero o scorpion",
   "lo ignora*",
+  "s",
+  "exec pm2 reset all",
+  "s",
+  "exec pm2 reset all",
   "s"
 ]

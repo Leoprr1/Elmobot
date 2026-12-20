@@ -1,6 +1,7 @@
 /**
  * Servicios de procesamiento de media con ffmpeg + sharp.
- * Versión optimizada y estable para stickers (imagen + video + extracción de audio).
+ * Versión optimizada y estable para stickers (imagen + video + auto-recorte + reducción de FPS ≤1MB).
+ * @author leo
  */
 
 const fs = require("node:fs");
@@ -19,8 +20,10 @@ const { getRandomNumber } = require("../utils");
 const { errorLog } = require("../utils/logger");
 const { TEMP_DIR } = require("../config");
 
-// Margen seguro por debajo de ~1 MB (en #2932 se reportan fallos cerca de 983 KB)
+// Límite estricto de 1 MB para el sticker final (y margen seguro para audio)
+const MAX_STICKER_BYTES = 1024 * 1024;
 const MAX_SOUND_STICKER_BYTES = 920 * 1024;
+const MAX_VIDEO_STICKER_SECONDS = 10;
 
 class FfmpegService {
   constructor() {
@@ -172,43 +175,105 @@ class FfmpegService {
   }
 
   // -------------------
-  // CONVERTIR A STICKER (TRANSPARENTE PRO)
+  // HELPER DE ESCALADO TRANSPARENTE
   // -------------------
-  async convertToSticker(inputPath, outputPath = null, isImage = false) {
+  _buildStickerFilter(size = 512, fps = null) {
+    const base =
+      "format=yuva420p," +
+      `scale=${size}:${size}:force_original_aspect_ratio=decrease,` +
+      `pad=${size}:${size}:(ow-iw)/2:(oh-ih)/2:color=0x00000000`;
+    return fps ? `${base},fps=${fps}` : base;
+  }
+
+  // -------------------
+  // CONVERTIR A STICKER (TRANSPARENTE PRO + AUTO-RECORTE 10s)
+  // -------------------
+  async convertToSticker(inputPath, outputPath = null, isImage = false, encodeOpts = {}) {
     if (!outputPath) outputPath = await this._createTempFilePath("webp");
 
-    const scaleFilter =
-      "format=yuva420p," +
-      "scale=512:512:force_original_aspect_ratio=decrease," +
-      "pad=512:512:(ow-iw)/2:(oh-ih)/2:color=0x00000000";
+    const size = encodeOpts.size || 512;
+    const fps = encodeOpts.fps || 12;
+    const qscale = encodeOpts.qscale ?? (isImage ? 90 : 60);
+    const maxSeconds = encodeOpts.maxSeconds || MAX_VIDEO_STICKER_SECONDS;
+    const compressionLevel = encodeOpts.compressionLevel ?? 6;
 
     if (isImage) {
       const options = [
         "-vcodec libwebp",
-        `-vf ${scaleFilter}`,
+        `-vf ${this._buildStickerFilter(size)}`,
         "-pix_fmt yuva420p",
         "-lossless 0",
-        "-compression_level 6",
-        "-qscale 90",
+        `-compression_level ${compressionLevel}`,
+        `-qscale ${qscale}`,
       ];
       return this._runFfmpeg(inputPath, outputPath, options);
     }
 
     const options = [
+      "-ss",
+      "0",
+      "-t",
+      String(maxSeconds),
       "-vcodec libwebp",
-      `-vf ${scaleFilter},fps=12`,
+      `-vf ${this._buildStickerFilter(size, fps)}`,
       "-pix_fmt yuva420p",
       "-loop 0",
       "-an",
-      "-t 8",
       "-preset picture",
       "-lossless 0",
-      "-compression_level 6",
-      "-qscale 60",
+      `-compression_level ${compressionLevel}`,
+      `-qscale ${qscale}`,
       "-metadata title=",
       "-metadata author=",
     ];
     return this._runFfmpeg(inputPath, outputPath, options);
+  }
+
+  // -------------------
+  // CONVERTIR A STICKER AJUSTADO A <= maxBytes (PRIORIZANDO BAJAR FPS)
+  // -------------------
+  async convertToStickerUnderLimit(
+    inputPath,
+    outputPath = null,
+    isImage = false,
+    maxBytes = MAX_STICKER_BYTES
+  ) {
+    if (!outputPath) outputPath = await this._createTempFilePath("webp");
+
+    const profiles = isImage
+      ? [
+          { size: 512, qscale: 90, compressionLevel: 6 },
+          { size: 512, qscale: 72, compressionLevel: 6 },
+          { size: 384, qscale: 60, compressionLevel: 6 },
+          { size: 320, qscale: 45, compressionLevel: 6 },
+        ]
+      : [
+          { size: 512, fps: 12, qscale: 60, maxSeconds: 10, compressionLevel: 6 },
+          { size: 512, fps: 10, qscale: 52, maxSeconds: 10, compressionLevel: 6 },
+          { size: 512, fps: 8, qscale: 45, maxSeconds: 10, compressionLevel: 6 },
+          { size: 448, fps: 6, qscale: 38, maxSeconds: 10, compressionLevel: 6 },
+          { size: 384, fps: 5, qscale: 32, maxSeconds: 10, compressionLevel: 6 },
+          { size: 384, fps: 4, qscale: 25, maxSeconds: 10, compressionLevel: 6 },
+          { size: 320, fps: 3, qscale: 20, maxSeconds: 10, compressionLevel: 6 },
+          { size: 320, fps: 3, qscale: 18, maxSeconds: 7, compressionLevel: 6 },
+        ];
+
+    let lastSize = Infinity;
+
+    for (const profile of profiles) {
+      await this.cleanup(outputPath);
+      await this.convertToSticker(inputPath, outputPath, isImage, profile);
+
+      if (!fs.existsSync(outputPath)) continue;
+      const size = fs.statSync(outputPath).size;
+      lastSize = size;
+
+      if (size <= maxBytes) {
+        return { outputPath, size, profile };
+      }
+    }
+
+    return { outputPath, size: lastSize, profile: profiles[profiles.length - 1] };
   }
 
   // -------------------
@@ -228,15 +293,19 @@ class FfmpegService {
   }
 
   // -------------------
-  // EXTRAER AUDIO A OGG OPUS LIMPIO (MONO 48kHz, <=10s)
+  // EXTRAER AUDIO A OGG OPUS LIMPIO (MONO 48kHz, <=10s, <=920KB)
   // -------------------
-  async extractAudioToOggOpus(inputPath, outputPath = null, maxSeconds = 10) {
+  async extractAudioToOggOpus(
+    inputPath,
+    outputPath = null,
+    maxSeconds = MAX_VIDEO_STICKER_SECONDS
+  ) {
     if (!outputPath) outputPath = await this._createTempFilePath("ogg");
 
     const hasAudio = await this.hasAudioStream(inputPath);
     if (!hasAudio) return null;
 
-    const bitrates = ["64k", "48k"];
+    const bitrates = ["64k", "48k", "32k"];
 
     for (const bitrate of bitrates) {
       const options = [
@@ -347,4 +416,3 @@ class FfmpegService {
 }
 
 module.exports = new FfmpegService();
-
