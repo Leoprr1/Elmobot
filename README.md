@@ -8,7 +8,7 @@
 
 <div align="center">
     <a href="https://github.com/Leoprr1/Elmobot">
-        <img alt="Versión" src="https://img.shields.io/badge/Vers%C3%A3o-10.0.0-blue">
+        <img alt="Versión" src="https://img.shields.io/badge/Versión-10.0.0-blue">
     </a>
 </div>
 
@@ -18,8 +18,8 @@
 ## este bot fue creado utilizando de base el takeshi-bot original de guiireal
 ## el tutorial de instalacion de este bot Elmobot esta en el repositorio
 
-[![Node.js](https://img.shields.io/badge/Node.js-22.14-green?logo=node.js)](https://nodejs.org/en)
-[![Baileys](https://img.shields.io/badge/Baileys-6.7.18-purple?logo=whatsapp)](https://github.com/WhiskeySockets/Baileys)
+[![Node.js](https://img.shields.io/badge/Node.js-26.14.0-green?logo=node.js)](https://nodejs.org/en)
+[![Baileys](https://img.shields.io/badge/Baileys-7.2.4-purple?logo=whatsapp)](https://github.com/WhiskeySockets/Baileys)
 [![PM2](https://img.shields.io/badge/PM2-Latest-online?logo=pm2)](https://pm2.keymetrics.io/)
 
 ---
@@ -35,6 +35,138 @@
 7. [Actualización de librerías](#-actualización-de-librerías)
 8. [Control de procesos](#-control-de-procesos)
 9. [Actualizar librería Baileys](#-actualizar-librería-baileys)
+
+---
+
+## comandos de el bot
+
+╭━━⪩ OWNER ⪨━━
+▢ • `.updateytdlp` <-- *actualiza el sistema de descarga de musica y demas*
+▢ • `.menugrupo` <-- *menu para administrar grupos globalmente*
+▢ • `.private on/off` <-- *activa y desactiva el bot del privado global*
+▢ • `.newtc on/off/status/reset` <-- *para el sistema de noticias global*
+▢ • `.exec menu` <-- *menu de comandos para el cmd*
+▢ • `.get-id` <-- *Devuelve el LID del contacto mencionado*
+▢ • `.set-menu-image` <-- *cambia la imagen del grupo*
+▢ • `.ping` <-- *verifica si el bot está en línea y tiempo de respuesta*
+▢ • `.vaciar` <-- *vacia los chats del bot*
+╰━━─「🌌」─━━
+
+╭━━⪩ PERFIL ⪨━━
+▢ • `.reg` <-- *para registrar tu perfil*
+▢ • `.reg2` <-- *para actualizar tu perfil*
+▢ • `.profile` <-- *para ver tu perfil*
+▢ • `.profile @mencion` <-- *para ver el perfil de otra persona*
+╰━━─「🧬」─━━
+
+╭━━⪩ ADMINS ⪨━━
+▢ • `.off` <-- *desactiva el bot en un grupo*
+▢ • `.on` <-- *activa el bot en el grupo*
+▢ • `.nsfw (1/0)` <-- *activa o desactiva los comandos cochinos*
+▢ • `.only-admin (1/0)` <-- *activa esto y solo los admins pueden usar el bot*
+▢ • `.only-admin (+/-) @mencion` <-- *le da autorizacion de utilizar el bot a usuarios individualmente*
+▢ • `.anti-audio (1/0)`
+▢ • `.anti-document (1/0)`
+▢ • `.anti-event (1/0)`
+▢ • `.anti-image (1/0)`
+▢ • `.anti-link (1/0)`
+▢ • `.anti-product (1/0)`
+▢ • `.anti-sticker (1/0)`
+▢ • `.anti-video (1/0)`
+▢ • `.auto-responder (1/0)` <-- *para que el bot hable*
+▢ • `.elmobotia (1/0)` <-- *para que hable más inteligente*
+▢ • `.tyc (1/0)` <-- *manda noticias de TyC Sports al grupo*
+▢ • `.agregar` <-- *para agregar a alguien al grupo*
+▢ • `.ban` <-- *para eliminar gente del grupo*
+▢ • `.mas-activos` <-- *muestra los mas activos*
+▢ • `.afk` <-- *da información de los inactivos*
+▢ • `.afkban` <-- *elimina a los que están afk más de 7 días*
+▢ • `.clear` <-- *limpia el chat con un largo msj*
+▢ • `.delete` <-- *borra un mensaje seleccionado*
+▢ • `.promote` <-- *le da admin a alguien*
+▢ • `.demote` <-- *le quita admin a un admin*
+▢ • `.tag` <-- *etiqueta a todo el grupo*
+▢ • `.link-group` <-- *dar el link del grupo*
+▢ • `.mute` <-- *mutea a un usuario*
+▢ • `.unmute` <-- *desmutea a un usuario*
+▢ • `.warn` <-- *ponerle strikes a alguien*
+▢ • `.unwarn` <-- *quita los strikes*
+▢ • `.open` <-- *abre el grupo*
+▢ • `.close` <-- *cierra el grupo*
+▢ • `.reveal` <-- *revela el contenido de una ft o video*
+▢ • `.welcome (1/0)` <-- *da la bienvenida a nuevos*
+▢ • `.exit (1/0)` <-- *manda msj de despedida al salir*
+╰━━─「🛡️」─━━
+
+╭━━⪩ RPG ⪨━━
+▢ • `.aventura` <-- *da esta lista en un mensaje sin todo el menú*
+▢ • `.rpg setname` <-- *ponerte nombre en el juego*
+▢ • `.rpg stats` <-- *ver tus estadísticas*
+▢ • `.rpg clan info` <-- *para ver los comandos de clan*
+▢ • `.rpg cooldowns` <-- *para ver los tiempos de espera activos de las actividades*
+▢ • `.rpg inventory` <-- *ver tu inventario*
+▢ • `.rpg daily` <-- *reclama la recompensa diaria*
+▢ • `.rpg hunt | mine | fish | work` <-- *trabajas, da xp y dinero*
+▢ • `.rpg gremio` <-- *ver el gremio*
+▢ • `.rpg academia` <-- *para estudiar habilidades*
+▢ • `.rpg casino` <-- *la timba bro*
+▢ • `.rpg dungeon D1/D2/D3` <-- *da xp, dinero y objetos -- la D1 desde nivel 0, D2 desde nivel 20, D3 desde nivel 40*
+▢ • `.rpg isla corrupta I1/I2/I3` <-- *da xp, dinero y objetos -- la I1 desde nivel 60, I2 desde nivel 80, I3 desde nivel 100*
+▢ • `.rpg mazmorra legendaria L1/L2/L3` <-- *da xp, dinero y objetos -- la L1 desde nivel 150, L2 desde nivel 200, L3 desde nivel 250*
+▢ • `.rpg evento-mascota` <-- *se juega de a 3 usuarios y podes conseguir un pokemon*
+▢ • `.rpg menu dungeon` <-- *dungeon ancestral*
+▢ • `.rpg shop` <-- *tienda básica de objetos*
+▢ • `.rpg home` <-- *para comprarte una casa*
+▢ • `.rpg limit` <-- *para activar el limit breaker que da x2 en ataque y defensa*
+▢ • `.rpg buy <código>` <-- *comprar un item en la shop*
+▢ • `.rpg equip <código>` <-- *equipar items*
+▢ • `.rpg equip mascota <código>` <-- *equipar la mascota*
+▢ • `.rpg unequip arma/armadura/mascota/itembox` <-- *quitar objetos equipados*
+▢ • `.rpg use <código> (solo pociones)` <-- *tomar pociones*
+▢ • `.rpg magia curar` <-- *curarte a vos mismo*
+▢ • `.rpg magia curar @otrouser` <-- *curar a otro usuario*
+▢ • `.rpg duel @usuario` <-- *mano a mano con otro usuario*
+▢ • `.rpg asesinar @usuario` <-- *se la metes mientras duerme XD*
+▢ • `.rpg ranking` <-- *ver top global*
+▢ • `.rpg list <código> <precio>` <-- *vender items*
+▢ • `.rpg list all` <-- *para vender todos los items del inventario principal*
+▢ • `.rpg dar <dinero/item> <cantidad/código> @usuario` <-- *dar monedas a alguien*
+▢ • `.rpg market` <-- *comprar items de otros usuarios*
+▢ • `.rpg buyplayer <código> <vendedor>` <-- *comprar de otro usuario*
+╰━━─「⭐」─━━
+
+╭━━⪩ PRINCIPAL ⪨━━
+▢ • `.formar-pareja` <-- *forma un top 5 parejas del grupo*
+▢ • `.top infieles/fieles/putos/geys/travas/regalados/pijudos/romanticos/pelotudos/machos` <-- *da un top 10*
+▢ • `.casarse` <-- *para eso obvio*
+▢ • `.divorce` <-- *por si todo terminó*
+▢ • `.infomatrimonio` <-- *ver cómo vas con tu amorcito*
+▢ • `.fake-chat` <-- *responde un mensaje que nunca envió*
+▢ • `.sticker` <-- *crear sticker desde imagen/video*
+▢ • `.toimage` <-- *crear imagen desde sticker*
+▢ • `.pm` <-- *descargar audios como música*
+▢ • `.pv` <-- *descargar videos*
+▢ • `.mp3` <-- *descargar audios como música en mp3*
+▢ • `.tts` <-- *convierte un texto en audio*
+▢ • `.abrazar`
+▢ • `.besar`
+▢ • `.bofetada`
+▢ • `.cenar`
+▢ • `.dado`
+▢ • `.golpear` <-- *selecciona el mensaje de la otra persona y disfruta*
+▢ • `.luchar`
+▢ • `.matar`
+╰━━─「🎡」─━━
+
+╭━━⪩ NSFW ⪨━━
+▢ • `.follar`
+▢ • `.pete`
+▢ • `.cum`
+▢ • `.69`
+▢ • `.rusa`
+▢ • `.dominar`
+▢ • `.cavalgar`
+╰━━─「🥵」─━━
 
 ---
 
